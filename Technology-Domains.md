@@ -9,6 +9,8 @@
   * https://gokit.io/
   * https://www.jaegertracing.io/
   * https://prometheus.io/
+  * https://kubernetes.io/docs/home/
+  * https://helm.sh/docs/
 * IoT
   * https://www.mainflux.com/
   * https://mainflux.readthedocs.io/en/latest/dev-guide/
