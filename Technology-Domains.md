@@ -16,8 +16,8 @@
   * https://kubernetes.io/docs/home/
   * https://helm.sh/docs/
 * IoT
-  * **https://www.mainflux.com/**
-  * https://mainflux.readthedocs.io/en/latest/dev-guide/
+  * https://www.mainflux.com/
+  * **https://mainflux.readthedocs.io/en/latest/dev-guide/**
 * Messaging
   * https://www.hivemq.com/blog/how-to-get-started-with-mqtt/
   * https://redis.io/topics/streams-intro
