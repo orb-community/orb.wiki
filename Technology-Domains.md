@@ -5,16 +5,16 @@
   * https://docs.docker.com/compose/
   * https://hub.docker.com/
 * Microservices
-  * https://github.com/go-kit/kit
+  * https://gokit.io/
 * IoT
   * https://www.mainflux.com/
   * https://mainflux.readthedocs.io/en/latest/dev-guide/
-
-
+* Messaging
   * https://www.hivemq.com/blog/how-to-get-started-with-mqtt/
+  * https://developers.google.com/protocol-buffers
+  * https://grpc.io/
+  * https://redis.io/topics/streams-intro
+* Database
+  * https://www.postgresql.org/docs/13/index.html
 
-protocol buffs
-grpc
-redis streams
-postgres
-mqtt
+
