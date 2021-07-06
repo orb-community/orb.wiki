@@ -1,5 +1,7 @@
 * Go Language
   * https://gobyexample.com/
+  * https://talks.golang.org/2015/go-for-java-programmers.slide#1
+  * https://github.com/golang/go/wiki/GoForCPPProgrammers
 * Docker
   * https://docs.docker.com/get-started/overview/
   * https://docs.docker.com/compose/
