@@ -9,6 +9,8 @@
 * Microservices
   * https://www.infoq.com/articles/microservices-design-ideals/
   * https://gokit.io/
+  * https://grpc.io/
+  * https://developers.google.com/protocol-buffers
   * https://www.jaegertracing.io/
   * https://prometheus.io/
   * https://kubernetes.io/docs/home/
@@ -18,8 +20,6 @@
   * https://mainflux.readthedocs.io/en/latest/dev-guide/
 * Messaging
   * https://www.hivemq.com/blog/how-to-get-started-with-mqtt/
-  * https://developers.google.com/protocol-buffers
-  * https://grpc.io/
   * https://redis.io/topics/streams-intro
   * https://docs.nats.io/
 * Database
