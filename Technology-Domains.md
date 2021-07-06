@@ -5,6 +5,7 @@
   * https://docs.docker.com/compose/
   * https://hub.docker.com/
 * Microservices
+  * https://www.infoq.com/articles/microservices-design-ideals/
   * https://gokit.io/
   * https://www.jaegertracing.io/
   * https://prometheus.io/
