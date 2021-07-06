@@ -14,6 +14,7 @@
   * https://developers.google.com/protocol-buffers
   * https://grpc.io/
   * https://redis.io/topics/streams-intro
+  * https://docs.nats.io/
 * Database
   * https://www.postgresql.org/docs/13/index.html
 
