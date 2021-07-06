@@ -9,4 +9,12 @@
 * IoT
   * https://www.mainflux.com/
   * https://mainflux.readthedocs.io/en/latest/dev-guide/
+
+
   * https://www.hivemq.com/blog/how-to-get-started-with-mqtt/
+
+protocol buffs
+grpc
+redis streams
+postgres
+mqtt
