@@ -1,7 +1,9 @@
 * Go Language
   * https://gobyexample.com/
 * Docker
-  * 
+  * https://docs.docker.com/get-started/overview/
+  * https://docs.docker.com/compose/
+  * https://hub.docker.com/
 * Microservices
   * https://github.com/go-kit/kit
 * IoT
