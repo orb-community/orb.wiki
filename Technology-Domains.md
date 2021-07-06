@@ -6,6 +6,8 @@
   * https://hub.docker.com/
 * Microservices
   * https://gokit.io/
+  * https://www.jaegertracing.io/
+  * https://prometheus.io/
 * IoT
   * https://www.mainflux.com/
   * https://mainflux.readthedocs.io/en/latest/dev-guide/
