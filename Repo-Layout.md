@@ -10,34 +10,33 @@
 │   ├── policies: policy manager microservice (CORE)
 │   ├── prom-sink: prometheus sink microservice (CORE)
 │   └── sinks: sink manager microservice (CORE)
-├── docker
-│   ├── configs
-│   ├── nats
-│   ├── nginx
+├── docker: build assets for docker containers and docker compose
+│   ├── configs: misc service configurations used in containers
+│   ├── nats: nats.conf
+│   ├── nginx: nginx config
 │   │   └── snippets
-│   ├── ssl
+│   ├── ssl: TLS cert config
 │   │   └── certs
-│   └── templates
-├── docs
+│   └── templates: template config
+├── docs: project documentation
 │   └── images
-├── fleet
-│   ├── api
-│   ├── postgres
-│   └── redis
+├── fleet: fleet manager microservice business logic
+│   ├── api: go-kit HTTP API 
+│   ├── postgres: postgreSQL repository implementation
+│   └── redis: systems events with redis streams
 │       ├── consumer
 │       └── producer
-├── internal
+├── internal: internal helper library, unstable interface
 │   └── httputil
-├── localconfig
-├── pkg
-│   ├── config
-│   ├── db
-│   ├── errors
-│   ├── mainflux
+├── pkg: public orb library, shared among microservices (ANTIPATTERN: USE SPARINGLY)
+│   ├── config: commandline configuration
+│   ├── db: database structures and routines
+│   ├── errors: error definitions and routines
+│   ├── mainflux: an implementation of a pass through mainflux "transformer"
 │   │   └── transformers
 │   │       └── passthrough
-│   └── types
-├── policies
+│   └── types: common structure definitions
+├── policies: 
 │   ├── api
 │   │   ├── grpc
 │   │   └── http
