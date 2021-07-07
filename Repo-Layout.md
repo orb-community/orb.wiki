@@ -5,7 +5,7 @@
 │       └── pktvisor: pktvisor orb sensor
 ├── build: build time assets (created by make)
 ├── cmd: main entry points to services and agent
-│   ├── agent: orb agent entry point (EDGE)
+│   ├── agent: orb agent (EDGE)
 │   ├── fleet: fleet manager microservice (CORE)
 │   ├── policies: policy manager microservice (CORE)
 │   ├── prom-sink: prometheus sink microservice (CORE)
