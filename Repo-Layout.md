@@ -1,15 +1,15 @@
 ```
 ├── RFCs: Request for Comments (Architectural Proposals)
-├── agent: Orb Agent business logic
+├── agent: orb ngent business logic
 │   └── backend: abstraction layer for different orb sensors
 │       └── pktvisor: pktvisor orb sensor
-├── build
-├── cmd
-│   ├── agent
-│   ├── fleet
-│   ├── policies
-│   ├── prom-sink
-│   └── sinks
+├── build: build time assets (created by make)
+├── cmd: main entry points to services and agent
+│   ├── agent: orb agent entry point (EDGE)
+│   ├── fleet: fleet manager microservice (CORE)
+│   ├── policies: policy manager microservice (CORE)
+│   ├── prom-sink: prometheus sink microservice (CORE)
+│   └── sinks: sink manager microservice (CORE)
 ├── docker
 │   ├── configs
 │   ├── nats
