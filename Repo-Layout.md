@@ -23,7 +23,7 @@
 ├── fleet: fleet manager microservice business logic
 │   ├── api: go-kit HTTP API 
 │   ├── postgres: postgreSQL repository implementation
-│   └── redis: systems events with redis streams
+│   └── redis: system events with redis streams
 │       ├── consumer
 │       └── producer
 ├── internal: internal helper library, unstable interface
@@ -36,26 +36,23 @@
 │   │   └── transformers
 │   │       └── passthrough
 │   └── types: common structure definitions
-├── policies: 
+├── policies: policy manager microservice business logic
 │   ├── api
-│   │   ├── grpc
-│   │   └── http
-│   ├── backend
-│   │   ├── orb
-│   │   └── pktvisor
-│   ├── pb
-│   ├── postgres
-│   └── redis
+│   │   ├── grpc: go-kit gRPC API 
+│   │   └── http: go-kit HTTP API 
+│   ├── pb: protocol buffer definitions (and generated code)
+│   ├── postgres: postgreSQL repository implementation
+│   └── redis: system events with redis streams
 │       └── producer
-├── promremotewrite
-├── sinks
-│   ├── api
-│   ├── postgres
-│   ├── redis
+├── promremotewrite: prometheus remote write implementation
+├── sinks: sink manager microservice business logic
+│   ├── api: go-kit HTTP API
+│   ├── postgres: go-kit HTTP API
+│   ├── redis: system events with redis streams
 │   │   ├── consumer
 │   │   └── producer
-│   └── writer
+│   └── writer: mainflux messaging consumers
 │       ├── consumer
-│       └── prom
-└── ui
+│       └── prom: prometheus messaging consumer logic
+└── ui: the portal interface
 ```
