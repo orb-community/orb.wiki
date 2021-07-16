@@ -23,8 +23,15 @@ These microservices are responsible for:
 
 These microservices have no user facing REST API.
 
+Data Model
+* `id` UUIDv4
+* `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels)
+* `description` Text field
+* `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`
+* `metadata` A schemeless JSON object representing backend specific configuration information
+
 Current supported sink backends include:
-* Prometheus
+* `prometheus`
 
 ### Prometheus Sink ([orb-prom-sink](https://github.com/ns1labs/orb/tree/develop/cmd/prom-sink))
 
