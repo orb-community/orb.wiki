@@ -9,6 +9,17 @@ This microservices responsible for:
 * Producing system events during sink CRUD operations for other microservices to consume
 * Maintaining sink configurations in a repository DB
 
+
+Data Model
+* `id` UUIDv4 (read only)
+* `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels)
+* `description` Text field
+* `tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field
+* `status` String field indicating status of this sink: `active` or `error` (read only)
+* `error` Text field indicating error message if status is error (read only)
+* `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`. Cannot change once created.
+* `config` A schemaless JSON object representing backend specific configuration information
+
 ## Backend Sink Handler Services
 
 These services represent the implementation of different sink types, able to integrate with their specific database or cloud service.
@@ -22,16 +33,6 @@ These microservices are responsible for:
 * Consuming system events from the policy service to understand the association between policies that apply to this sink type, and which configured back ends to send the data to
 
 These microservices have no user facing REST API.
-
-Data Model
-* `id` UUIDv4 (read only)
-* `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels)
-* `description` Text field
-* `tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field
-* `status` String field indicating status of this sink: `active` or `error` (read only)
-* `error` Text field indicating error message if status is error (read only)
-* `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`. Cannot change once created.
-* `config` A schemaless JSON object representing backend specific configuration information
 
 Current supported sink backends include:
 * `prometheus`
