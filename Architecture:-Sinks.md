@@ -8,7 +8,7 @@ This microservices responsible for:
 * `/features/sinks` User facing list of available sink backends
 * Producing system events during sink CRUD operations for other microservices to consume
 * Maintaining sink configurations in a repository DB
-* Expose gRPC endpoint for other services e.g. allowed the policy manager to verify a sink `id`
+* Expose gRPC service for other services e.g. allowed the policy manager to verify a sink `id`
 
 
 Sink Data Model
