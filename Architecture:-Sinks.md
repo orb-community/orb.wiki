@@ -31,7 +31,7 @@ Current supported sink backends include:
 This microservices implements the integration to Prometheus time series databases using `remote_write`
 
 Required configuration data:
-* `remote_host`: The remote host to remote_write the prometheus metric to
+* `remote_host`: The remote host to remote_write the prometheus metrics to
 * `username`: If required by prometheus setup, the user name to connect
 * `password`: If required by prometheus setup, the password to connect
 
