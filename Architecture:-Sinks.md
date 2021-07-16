@@ -4,9 +4,10 @@ A **Sink** is a database or cloud location made available to send Agent output t
 ## Sink Service ([orb-sinks](https://github.com/ns1labs/orb/tree/develop/sinks))
 
 This microservices responsible for:
-* User facing CRUD management of Sink configurations, including validation of backend specific sink configuration
-* User facing list of available sink backends
+* `/sinks` User facing CRUD management of Sink configurations, including validation of backend specific sink configuration
+* `/features/sinks` User facing list of available sink backends
 * Producing system events during sink CRUD operations for other microservices to consume
+* Maintaining sink configurations in a repository DB
 
 ## Backend Sink Handler Services
 
@@ -16,6 +17,7 @@ These microservices are responsible for:
 * Backend specific sink integration functionality: communicating with the specific backend
 * Consuming appropriate metric output from the agents and sending it to the configured backend
 * Maintaining status of the connection to the backend, including indicating failure state such as unable to connect
+* Communicating with sink service via gRPC to pull configurations as necessary
 * Consuming system events from the sink service to understand when sink configurations add, change, or delete
 * Consuming system events from the policy service to understand the association between policies that apply to this sink type, and which configured back ends to send the data to
 
