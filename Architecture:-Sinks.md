@@ -15,11 +15,13 @@ These services represent the implementation of different sink types, able to int
 
 These microservices are responsible for:
 * Backend specific sink integration functionality: communicating with the specific backend
-* Consuming appropriate metric output from the agents and sending it to the configured backend
+* Consuming appropriate metric output from the agents, handle deserialization/decompression if necessary, and sending it to the configured backend
 * Maintaining status of the connection to the backend, including indicating failure state such as unable to connect
 * Communicating with sink service via gRPC to pull configurations as necessary
 * Consuming system events from the sink service to understand when sink configurations add, change, or delete
 * Consuming system events from the policy service to understand the association between policies that apply to this sink type, and which configured back ends to send the data to
+
+These microservices have no user facing REST API.
 
 Current supported sink backends include:
 * Prometheus
