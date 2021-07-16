@@ -12,7 +12,7 @@ These microservices are responsible for:
 * Backend specific sink integration functionality: communicating with the specific backend
 
 Current supported sink backends include:
-* [Prometheus](Prometheus-Sink)
+* Prometheus
 
 ### Prometheus Sink ([orb-prom-sink](https://github.com/ns1labs/orb/tree/develop/cmd/prom-sink))
 
