@@ -1,4 +1,4 @@
-## Concepts
+
 
 ### Agent
 A sensor that is installed next to a data source (at the edge) so that it can summarize, analyze, and collect information. 
