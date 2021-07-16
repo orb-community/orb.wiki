@@ -10,7 +10,7 @@ This microservice is responsible for:
 * `/features/sinks` User facing list of available sink backends
 * Producing system events during sink CRUD operations for other microservices to consume
 * Maintaining sink configurations in a repository DB
-* Expose gRPC service for other services e.g. enable the policy manager to verify a sink `id`, enable sink back in services to retrieving sink config
+* Exposing gRPC service for other services e.g. enable the policy manager to verify a sink `id`, enable sink back in services to retrieving sink `config`
 
 
 Sink Data Model
