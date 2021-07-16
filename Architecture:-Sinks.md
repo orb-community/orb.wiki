@@ -23,6 +23,7 @@ Sink Data Model
 * `error` Text field indicating error message if status is error (read only)
 * `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`. Cannot change once created.
 * `config` An JSON object representing backend specific configuration information
+* `ts_created` A timestamp of date creation
 
 Sink Feature Data Model
 * `backend` String field of the name of the backend. Used when creating new sinks in the `backend` sink field
