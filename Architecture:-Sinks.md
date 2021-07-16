@@ -27,8 +27,10 @@ Data Model
 * `id` UUIDv4
 * `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels)
 * `description` Text field
+* `status` String field indicating status of this sink: `active` or `error`
+* `error` Text field indicating error message if status is error
 * `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`
-* `metadata` A schemeless JSON object representing backend specific configuration information
+* `config` A schemaless JSON object representing backend specific configuration information
 
 Current supported sink backends include:
 * `prometheus`
@@ -37,10 +39,12 @@ Current supported sink backends include:
 
 This microservices implements the integration to Prometheus time series databases using `remote_write`
 
-Required configuration data:
+Required sink specific configuration data:
 * `remote_host`: The remote host to remote_write the prometheus metrics to
 * `username`: If required by prometheus setup, the user name to connect
 * `password`: If required by prometheus setup, the password to connect
+
+_Note: more options may be necessary, reference https://prometheus.io/docs/prometheus/2.27/configuration/configuration/#remote_write_
 
 
 
