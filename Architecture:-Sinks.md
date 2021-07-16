@@ -27,7 +27,18 @@ Sink Data Model
 Sink Feature Data Model
 * `backend` String field of the name of the backend. Used when creating new sinks in the `backend` sink field
 * `description` Text field of the description of the backend
+* `config` A JSON object of a description the backend configuration key/values that the UI should collect.
 
+```
+[
+{
+ "title": "Remote Host,
+ "type": "string",
+ "name": "remote_host"
+},
+...
+]
+```
 
 ## Backend Sink Handler Services
 
