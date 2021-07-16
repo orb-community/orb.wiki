@@ -10,8 +10,12 @@ This microservices responsible for:
 
 ## Backend Sink Handler Services
 
+These services represent the implementation of different sink types, able to integrate with their specific database or cloud service.
+
 These microservices are responsible for:
 * Backend specific sink integration functionality: communicating with the specific backend
+* Consuming appropriate metric output from the agents and sending it to the configured backend
+* Maintaining status of the connection to the backend, including indicating failure state such as unable to connect
 
 Current supported sink backends include:
 * Prometheus
