@@ -28,4 +28,12 @@ Current supported sink backends include:
 
 ### Prometheus Sink ([orb-prom-sink](https://github.com/ns1labs/orb/tree/develop/cmd/prom-sink))
 
-This microservices handles integration to Prometheus time series databases
+This microservices implements the integration to Prometheus time series databases using `remote_write`
+
+Required configuration data:
+* `remote_host`: The remote host to remote_write the prometheus metric to
+* `username`: If required by prometheus setup, the user name to connect
+* `password`: If required by prometheus setup, the password to connect
+
+
+
