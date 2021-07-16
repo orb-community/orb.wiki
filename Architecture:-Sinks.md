@@ -21,7 +21,7 @@ Sink Data Model
 * `status` String field indicating status of this sink: `active` or `error` (read only)
 * `error` Text field indicating error message if status is error (read only)
 * `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`. Cannot change once created.
-* `config` An opaque JSON object representing backend specific configuration information
+* `config` An JSON object representing backend specific configuration information
 
 Sink Feature Data Model
 * `backend` String field of the name of the backend. Used when creating new sinks in the `backend` sink field
