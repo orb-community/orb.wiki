@@ -11,6 +11,7 @@ This microservice is responsible for:
 * Producing system events during sink CRUD operations for other microservices to consume
 * Maintaining sink configurations in a repository DB
 * Exposing gRPC service for other services e.g. enable the policy manager to verify a sink `id`, enable sink back in services to retrieving sink `config`
+* Validating backend specific configuration based on the available backends
 
 
 Sink Data Model
