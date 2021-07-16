@@ -10,15 +10,20 @@ This microservices responsible for:
 * Maintaining sink configurations in a repository DB
 
 
-Data Model
+Sink Data Model
 * `id` UUIDv4 (read only)
-* `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels)
+* `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field
 * `description` Text field
 * `tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field
 * `status` String field indicating status of this sink: `active` or `error` (read only)
 * `error` Text field indicating error message if status is error (read only)
 * `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`. Cannot change once created.
 * `config` A schemaless JSON object representing backend specific configuration information
+
+Sink Feature Data Model
+* `backend` String field of the name of the backend. Used when creating new sinks in the `backend` sink field
+* `description` Text field of the description of the backend
+
 
 ## Backend Sink Handler Services
 
