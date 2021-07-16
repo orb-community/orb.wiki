@@ -24,12 +24,12 @@ These microservices are responsible for:
 These microservices have no user facing REST API.
 
 Data Model
-* `id` UUIDv4
+* `id` UUIDv4 (read only)
 * `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels)
 * `description` Text field
-* `status` String field indicating status of this sink: `active` or `error`
-* `error` Text field indicating error message if status is error
-* `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`
+* `status` String field indicating status of this sink: `active` or `error` (read only)
+* `error` Text field indicating error message if status is error (read only)
+* `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`. Cannot change once created.
 * `config` A schemaless JSON object representing backend specific configuration information
 
 Current supported sink backends include:
