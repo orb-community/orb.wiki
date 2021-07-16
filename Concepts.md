@@ -1,4 +1,4 @@
-
+<img src="https://raw.githubusercontent.com/ns1labs/orb/develop/docs/images/OrbArchitectureConcepts.png" width="1400">
 
 ### Agent
 A sensor that is installed next to a data source (at the edge) so that it can summarize, analyze, and collect information. 
