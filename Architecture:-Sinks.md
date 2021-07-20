@@ -8,7 +8,7 @@ A **Sink** is a database or cloud location made available to send Agent output t
 This microservice is responsible for:
 * `/sinks` User facing CRUD management of Sink configurations, including validation of backend specific sink configuration
 * `/features/sinks` User facing list of available sink backends
-* `/sinks/validate?` Validating backend specific configuration based on the available backends
+* Validating backend specific configuration based on the available backends
 * Producing system events during sink CRUD operations for other microservices to consume
 * Maintaining sink configurations in a repository DB
 * Exposing gRPC service for other services e.g. enable the policy manager to verify a sink `id`, enable sink back in services to retrieving sink `config`
