@@ -21,22 +21,21 @@ This microservice is responsible for:
   * interact with mainflux things service (1:1 between agent group and channel), maintaining connections between group channel and agents in the group
 
 Agent Data Model
-* `id` UUIDv4 (read only) (known as `mf_thing_id` in the internal models because it comes from the mainflux thing id)
-* `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field
-* `channel_id` Communication channel ID (UUIDv4), unique to this agent and created at agent creation (read only)
-* `agent_tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: sent in by the agent when it connects (read only)
-* `orb_tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI
-* `agent_metadata` JSON object sent in by the agent representing its Capabilities (read only)
-* `state` Current connection status of the agent, one of: 'new', 'online', 'offline', 'stale', 'removed' (read only)
-* `ts_created` A timestamp of date creation (read only)
-* `last_hb_data` JSON object sent in by the agent as its last heartbeat (read only)
-* `ts_last_hb` A time stamp of the last heartbeat that was received (read only)
+| DB Field | JSON Field | Public | ReadOnly | Description |
+| :- | :- | :-: | :-: | :- |
+| `mf_thing_id` | `id` | X | X | UUIDv4b (known as `mf_thing_id` in the internal models because it comes from the mainflux thing id) |
+| `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
+| `mf_channel_id` | `channel_id` |  | X | Communication channel ID (UUIDv4), unique to this agent and created at agent creation |
+| `agent_tags` | `agent_tags` | X | X | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: sent in by the agent when it connects |
+| `orb_tags` | `orb_tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
+| `ts_created` | `ts_created` | X | X | A timestamp of creation |
+| `agent_metadata` | `agent_metadata` | X | X | JSON object sent in by the agent representing its Capabilities |
+| `state` | `state` | X | X | Current connection status of the agent, one of: 'new', 'online', 'offline', 'stale', 'removed' |
+| `last_hb_data` | `last_hb_data` | X | X | JSON object sent in by the agent as its last heartbeat |
+| `ts_last_hb` | `ts_last_hb` | X | X | A time stamp of the last heartbeat that was received |
+
 
 Agent Group Data Model
-
-* `tags` 
-* `ts_created` A timestamp of date creation (read only)
-
 | DB Field | JSON Field | Public | ReadOnly | Description |
 | :- | :- | :-: | :-: | :- |
 | `id` | `id` | X | X | UUIDv4 |
