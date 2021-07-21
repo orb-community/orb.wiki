@@ -23,7 +23,7 @@ This microservice is responsible for:
 Agent Data Model
 * `id` UUIDv4 (read only) (known as `mf_thing_id` in the internal models because it comes from the mainflux thing id)
 * `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field
-* `channel_id` Communication channel ID (UUIDv4), created at agent creation (read only)
+* `channel_id` Communication channel ID (UUIDv4), unique to this agent and created at agent creation (read only)
 * `agent_tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: sent in by the agent when it connects (read only)
 * `orb_tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI
 * `agent_metadata` JSON object sent in by the agent representing its Capabilities (read only)
