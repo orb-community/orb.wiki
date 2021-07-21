@@ -24,7 +24,7 @@ Agent Data Model
 | DB Field | JSON Field | Public | ReadOnly | Description |
 | :- | :- | :-: | :-: | :- |
 | `mf_thing_id` | `id` | X | X | UUIDv4 (known as `mf_thing_id` in the internal models because it comes from the mainflux thing id) |
-| `mf_owner_id` | N/A |  |  | UUIDv4 tenant owner ID |
+| `mf_owner_id` |  |  |  | UUIDv4 tenant owner ID |
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
 | `mf_channel_id` | `channel_id` |  | X | Communication channel ID (UUIDv4), unique to this agent and created at agent creation |
 | `agent_tags` | `agent_tags` | X | X | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: sent in by the agent when it connects |
@@ -40,7 +40,7 @@ Agent Group Data Model
 | DB Field | JSON Field | Public | ReadOnly | Description |
 | :- | :- | :-: | :-: | :- |
 | `id` | `id` | X | X | UUIDv4 |
-| `mf_owner_id` | N/A |  |  | UUIDv4 tenant owner ID |
+| `mf_owner_id` |  |  |  | UUIDv4 tenant owner ID |
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
 | `mf_channel_id` | `channel_id` |  | X | Communication channel ID (UUIDv4), unique to this group and created at a group creation |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
