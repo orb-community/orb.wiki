@@ -21,7 +21,7 @@ This microservice is responsible for:
   * interact with mainflux things service (1:1 between agent group and channel), maintaining connections between group channel and agents in the group
 
 Agent Data Model
-* `id` UUIDv4 (read only)
+* `id` UUIDv4 (read only) (known as `mf_thing_id` in the internal models because it comes from the mainflux thing id)
 * `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field
 * `description` Text field
 * `orb_tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field
