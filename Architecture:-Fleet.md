@@ -20,7 +20,7 @@ This microservice is responsible for:
   * provide gRPC service that allows policy service to verify agent groups during policy creation
   * interact with mainflux things service (1:1 between agent group and channel), maintaining connections between group channel and agents in the group
 
-Agent Data Model
+## Agent Data Model
 | DB Field | JSON Field | Public | ReadOnly | Description |
 | :- | :- | :-: | :-: | :- |
 | `mf_thing_id` | `id` | X | X | UUIDv4 (known as `mf_thing_id` in the internal models because it comes from the mainflux thing id) |
@@ -36,7 +36,7 @@ Agent Data Model
 | `ts_last_hb` | `ts_last_hb` | X | X | A time stamp of the last heartbeat that was received |
 
 
-Agent Group Data Model
+## Agent Group Data Model
 | DB Field | JSON Field | Public | ReadOnly | Description |
 | :- | :- | :-: | :-: | :- |
 | `id` | `id` | X | X | UUIDv4 |
