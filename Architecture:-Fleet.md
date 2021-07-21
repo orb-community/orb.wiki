@@ -5,9 +5,22 @@
 ## Fleet Service ([orb-fleet](https://github.com/ns1labs/orb/tree/develop/fleet))
 
 This microservice is responsible for:
-* `/agents` User facing CRUD management of Agents
-* `/agent_groups` User facing CRUD management of Agents Groups
-* 
+
+* Agent communications ([RPC list here](https://github.com/ns1labs/orb/blob/develop/fleet/comms_rpc.go))
+  * maintain MQTT channels to all agents
+  * process client RPC requests (e.g. request for policies)
+  * send control plane RPC requests (e.g. list of groups)
+  * process heartbeats and capabilities from agents, maintain information about their state
+  * consume system events from policy service to send agents policy updates in real time according to their group membership
+* Agent management
+  * `/agents` User facing CRUD management of Agents
+  * especially bootstrapping a new agent to receive connection information (id, channel, key)
+* Agent Group management
+  * `/agent_groups` User facing CRUD management of Agents Groups
+  * provide gRPC service that allows policy service to verify agent groups during policy creation
+
+
+
 
 
 
