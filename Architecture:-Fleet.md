@@ -39,3 +39,8 @@ Agent Group Data Model
 * `tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI
 * `ts_created` A timestamp of date creation (read only)
 
+| DB Field | JSON Field | Public | ReadOnly | Description |
+| :-: | :-: | :-: | :-: | :- |
+| `id` | `id` | X | X | UUIDv4 |
+
+
