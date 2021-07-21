@@ -27,7 +27,9 @@ Agent Data Model
 * `agent_tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: sent in by the agent when it connects (read only)
 * `state` Current connection status of the agent, one of: 'new', 'online', 'offline', 'stale', 'removed' (read only)
 * `orb_tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI
-* `agent_metadata` JSON object sent in by the agent representing its Capabilities
-* `ts_created` A timestamp of date creation
+* `agent_metadata` JSON object sent in by the agent representing its Capabilities (read only)
+* `ts_created` A timestamp of date creation (read only)
+* `last_hb_data` JSON object sent in by the agent as its last heartbeat (read only)
+* `ts_last_hb` A time stamp of the last heartbeat that was received (read only)
 
 
