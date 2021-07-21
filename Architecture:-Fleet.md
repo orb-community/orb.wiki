@@ -15,6 +15,7 @@ This microservice is responsible for:
 * Agent management
   * `/agents` User facing CRUD management of Agents
   * especially bootstrapping a new agent to receive connection information (id, channel, key)
+  * interact with mainflux things service (1:1 between agent and thing), maintaining things, channels, and their connection
 * Agent Group management
   * `/agent_groups` User facing CRUD management of Agents Groups
   * provide gRPC service that allows policy service to verify agent groups during policy creation
