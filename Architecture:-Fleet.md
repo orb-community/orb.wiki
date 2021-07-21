@@ -42,6 +42,6 @@ This microservice is responsible for:
 | `id` | `id` | X | X | UUIDv4 |
 | `mf_owner_id` |  |  |  | UUIDv4 tenant owner ID |
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
-| `mf_channel_id` | `channel_id` |  | X | Communication channel ID (UUIDv4), unique to this group and created at a group creation |
+| `mf_channel_id` | `channel_id` |  | X | Communication channel ID (UUIDv4), unique to this group and created at group creation |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
