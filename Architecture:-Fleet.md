@@ -32,4 +32,10 @@ Agent Data Model
 * `last_hb_data` JSON object sent in by the agent as its last heartbeat (read only)
 * `ts_last_hb` A time stamp of the last heartbeat that was received (read only)
 
+Agent Group Data Model
+* `id` UUIDv4 (read only)
+* `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field
+* `channel_id` Communication channel ID (UUIDv4), unique to this group and created at a group creation (not publicly visible)
+* `tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI
+* `ts_created` A timestamp of date creation (read only)
 
