@@ -7,7 +7,6 @@
 This microservice is responsible for:
 
 * Agent communications ([RPC list here](https://github.com/ns1labs/orb/blob/develop/fleet/comms_rpc.go))
-  * maintain MQTT channels to all agents
   * process client RPC requests (e.g. request for policies)
   * send control plane RPC requests (e.g. list of groups)
   * process heartbeats and capabilities from agents, maintain information about their state
