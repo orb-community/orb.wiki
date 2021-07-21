@@ -19,6 +19,7 @@ This microservice is responsible for:
   * `/agent_groups` User facing CRUD management of Agents Groups
   * provide gRPC service that allows policy service to verify agent groups during policy creation
   * interact with mainflux things service (1:1 between agent group and channel), maintaining connections between group channel and agents in the group
+  * able to report on which and how many agents currently match the group
 
 ## Agent Data Model
 | DB Field | JSON Field | Public | ReadOnly | Description |
