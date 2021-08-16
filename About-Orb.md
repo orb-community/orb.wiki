@@ -52,7 +52,6 @@ Orb is composed of a side-car style agent (the open source [pktvisor](https://gi
     - Provides a single pane of glass across all sensors
     - Provides a deep dive into visualizations and analytics that can help you make more effective network decisions in the future
 
-[https://lh6.googleusercontent.com/SvEhblD_lBwzFm8KO43SgeH1K3oynbYVp562lrfXU1cIWKzXD2-VkcuWrVM5yUdUA9Xb5h1q_LOLGdGsmhGlIa7E-A2-fpRvzKpxlwXydCRi18PnHzLy8BqVbfJMXGggmmqgjOGa](https://lh6.googleusercontent.com/SvEhblD_lBwzFm8KO43SgeH1K3oynbYVp562lrfXU1cIWKzXD2-VkcuWrVM5yUdUA9Xb5h1q_LOLGdGsmhGlIa7E-A2-fpRvzKpxlwXydCRi18PnHzLy8BqVbfJMXGggmmqgjOGa)
 
 ## **Integrations**
 
@@ -67,9 +66,8 @@ Orb is composed of a side-car style agent (the open source [pktvisor](https://gi
 
 ## Architecture Overview
 
-[Orb_Dev_Bootstrap.mp4](https://drive.google.com/file/d/1dIM1cVz79Pc2VWG-yZFp1uwBCtm9Xa2B/view?usp=drivesdk)
 
-![About%20ORB%20be2b52315afa4f58bb6a072a7958b662/Untitled.png](About%20ORB%20be2b52315afa4f58bb6a072a7958b662/Untitled.png)
+
 
 ## Project Wiki
 
