@@ -61,22 +61,6 @@ Orb is composed of a side-car style agent (the open source [pktvisor](https://gi
 - Elasticsearch
 - Grafana
 
-## **Internal use only messaging**
-
-## **Use Cases for Orb**
-
-***Use Case #1***
-
-As an operator, I want to collect key summarised network metrics from the edges of my distributed infrastructure into a single pane of glass so that I can quickly understand the health of my system. I want to be able to dynamically adjust the information I collect in real time from a central control plane. I want to visualize and automate against the results.
-
-***Use Case #2***
-
-As a Customer Success engineer, I want to help my IaaS customers understand and diagnose their traffic patterns and problems. I want to be able to explore data relevant to them, creating new datasets on the fly to address their concerns, with the ability to directly show them supporting evidence in the form of data and graphs.
-
-***Use Case #3***
-
-As a Professional Services engineer, I want to architect solutions for my clients which involves understanding their existing traffic patterns to ensure a smooth migration. I want to architect observability into the new solution, giving them the ability to understand and visualize their traffic on the new system.
-
 ## Pktvisor in 15 minutes
 
 [pktvisor IDS 2021.pdf](https://drive.google.com/file/d/1fEydsa-suUbE9fNHo87zY88mOmbeZviU/view?usp=drivesdk)
@@ -99,13 +83,6 @@ As a Professional Services engineer, I want to architect solutions for my client
 
 [027_extracting_signal_fast_traffic_analysis_and_smart_aggregation_in_global_edge_networks_shannon_weyrick_ns1_clare_gollnick_ns1.mp4](https://drive.google.com/file/d/1AjhbUjkXT5saBP6iYIZjoinYsiZ5LDaV/view?usp=drivesdk)
 
-## Wireframes and UI
-
-[https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FUISAO0KgBsDbrxPdtNf33B%2FOrb-Wireframes-(UX-R1.2)%3Fnode-id%3D0%253A1](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FUISAO0KgBsDbrxPdtNf33B%2FOrb-Wireframes-(UX-R1.2)%3Fnode-id%3D0%253A1)
-
-[https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F5jZNpc8JMsY2Tj3OQJzgxt%2FOrb-Product-Portal-UI%3Fnode-id%3D11%253A3](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F5jZNpc8JMsY2Tj3OQJzgxt%2FOrb-Product-Portal-UI%3Fnode-id%3D11%253A3)
-
-[https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F5jZNpc8JMsY2Tj3OQJzgxt%2FOrb-Product-Portal-UI%3Fnode-id%3D277%253A730](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F5jZNpc8JMsY2Tj3OQJzgxt%2FOrb-Product-Portal-UI%3Fnode-id%3D277%253A730)
 
 ## NEWS
 
