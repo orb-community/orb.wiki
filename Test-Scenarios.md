@@ -60,11 +60,63 @@ Unhappy paths follow the same steps as the happy paths and just changes the data
 
 ### Happy paths:
 1. Add a new sink with valid name, type and remote host and without other information.
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert valid name
+   - when insert valid type
+   - When press "NEXT" button
+   - When insert valid remote host
+   - When press "NEXT" button
+   - When press "SAVE" button
+   - Then sink should be successfully created
+   - Then referred sink should be displayed on all sinks page
+
 2. Add a new sink with all information valid
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert valid name
+   - When insert valid description
+   - when insert valid type
+   - When press "NEXT" button
+   - When insert valid remote host
+   - When insert valid Username
+   - When insert valid Password
+   - When press "NEXT" button
+   - When press "SAVE" button
+   - Then sink should be successfully created
+   - Then referred sink should be displayed on all sinks page
+
 3. Edit existing sink by the edit button on “all sinks” page
+   - Given there is on Sink Management-all sinks page  
+   - Given there is a sink already created
+   - When press "edit" button
+   - Then editing the details must be enabled
+   - Then edited information must be overwritten
+
 4. Visualize existing sink
+   - Given there is on Sink Management-all sinks page  
+   - Given there is a sink already created
+   - When press "visualize" button
+   - Then sink details visualization should be opened
+   - Then name, description, service type, remote host, date created and status should be displayed
+
 5. Edit existing sink by the edit button on visualize existing sink page
+   - Given there is on Sink Management-all sinks page  
+   - Given there is a sink already created
+   - When press "visualize" button
+   - When press "edit" button
+   - Then visualization should be closed
+   - Then editing the details must be enabled
+   - Then edited information must be overwritten
+
 6. Remove existing sink writing sink’s name correctly
+   - Given there is on Sink Management-all sinks page  
+   - Given there is a sink already created
+   - When press "Remove" button
+   - When type the sink name label correctly
+   - When press "I UNDERSTAND, DELETE THIS SINK" button
+   - Then referred sink should be deleted
+
 7. Filter sinks by Name
 8. Filter sinks by Description
 9. Filter sinks by Type
@@ -73,10 +125,73 @@ Unhappy paths follow the same steps as the happy paths and just changes the data
 
 ### Unhappy paths:
 1. Add a new sink without any information
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert no name
+   - When insert no description
+   - when insert no type
+   - Then "NEXT" button shouldn't be enabled
+
 2. Add a new sink without Name
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert no name
+   - When insert valid description
+   - when insert valid type
+   - Then "NEXT" button shouldn't be enabled
+
 3. Add a new sink with invalid Name
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert invalid name
+   - When insert valid description
+   - when insert valid type
+   - Then "NEXT" button shouldn't be enabled
+
 4. Add a new sink without Type
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert valid name
+   - When insert valid description
+   - when insert no type
+   - Then "NEXT" button shouldn't be enabled
+
 5. Add a new sink with invalid Type
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert valid name
+   - When insert valid description
+   - when insert invalid type
+   - Then "NEXT" button shouldn't be enabled
+
 6. Add a new sink without Remote Host
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert valid name
+   - When insert valid description
+   - when insert valid type
+   - When press "NEXT" button
+   - When insert no remote host
+   - When insert valid Username
+   - When insert valid Password
+   - Then "NEXT" button shouldn't be enabled
+
 7. Add a new sink with invalid Remote Host
+   - Given there is on Sink Management page  
+   - When press "+NEW SINK" button
+   - When insert valid name
+   - When insert valid description
+   - when insert valid type
+   - When press "NEXT" button
+   - When insert invalid remote host
+   - When insert valid Username
+   - When insert valid Password
+   - Then "NEXT" button shouldn't be enabled
+
 8. Remove existing sink writing sink’s name incorrectly
+   - Given there is on Sink Management-all sinks page  
+   - Given there is a sink already created
+   - When press "Remove" button
+   - When type the sink name label incorrectly
+   - When press "I UNDERSTAND, DELETE THIS SINK" button
+   - Then referred sink should be deleted
