@@ -2,9 +2,9 @@
 
 ## Golang
 
-The installation process is quite simple. The first step it's to choice the go version that you wanna install. Just access the [official site](https://golang.org/dl/), and choice the desired version ( [https://golang.org/dl/go1.16.5.linux-amd64.tar.gz](https://golang.org/dl/go1.16.5.linux-amd64.tar.gz)). The recommendation it's always download the most updated version.
+The installation process is quite simple. The first step it's to choose the go version that you wanna install. Just access the [official site](https://golang.org/dl/), and choose the desired version ( [https://golang.org/dl/go1.16.5.linux-amd64.tar.gz](https://golang.org/dl/go1.16.5.linux-amd64.tar.gz)). The recommendation it's always to download the most updated version.
 
-To download on linux, execute the command below on terminal:
+To download on Linux, execute the command below on the terminal:
 
 ```bash
 # select the version that you would like to install
@@ -13,13 +13,13 @@ cd ~
 curl -O "[https://golang.org/dl/go${VERSAO_GO}.linux-amd64.tar.gz](https://golang.org/dl/go1.16.5.linux-amd64.tar.gz)"
 ```
 
-Now unpack the files with the follow command:
+Now unpack the files with the following command:
 
 ```bash
 tar xvf "go${VERSAO_GO}.linux-amd64.tar.gz"
 ```
 
-Next, move the files to the bin directory of your linux user:
+Next, move the files to the bin directory of your Linux user:
 
 ```bash
 sudo mv go /usr/local
@@ -31,7 +31,7 @@ Now test your go installation:
 go version
 ```
 
-In case of Error, try to export the go path with the command below:
+In case of error, try to export the go path with the command below:
 
 ```bash
 PATH=$PATH:/usr/local/go/bin
@@ -45,7 +45,7 @@ PATH=$PATH:/usr/local/go/bin
 
 ### Visual Studio Code
 
-You can install using the follow link:
+You can install using the following link:
 
 [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 
@@ -63,7 +63,7 @@ For VS Code, you need to install some extensions. Install [Luke Hoban](https://g
 code --install-extension ms-vscode.go
 ```
 
-When open a Go file for the first time on VS Code, it will indicate witch analysis tools are missing. Click on the button to install. You can check the complete list of tools [here](https://github.com/Microsoft/vscode-go/wiki/Go-tools-that-the-Go-extension-depends-on).
+When opening a Go file for the first time on VS Code, it will indicate which analysis tools are missing. Click on the button to install. You can check the complete list of tools [here](https://github.com/Microsoft/vscode-go/wiki/Go-tools-that-the-Go-extension-depends-on).
 
 ### Go Debugger
 
@@ -85,7 +85,8 @@ go get -u github.com/go-delve/delve/cmd/dlv
 - Gitkraken
     - Download link: [https://www.gitkraken.com/](https://www.gitkraken.com/)
 
-Or can use the command line, and in case of doing bullshit, just use the link below:
+Or can use the command line, and in case of mistakes, OhShitGit! may help, it mentions strategies for getting out of git messes, tangles and
+other problems.
 
 [https://ohshitgit.com/](https://ohshitgit.com/)
 
@@ -135,7 +136,7 @@ The minimal, blazing-fast, and infinitely customizable prompt for any shell!
 
 ### Yakuake
 
-Yakuake is a top-down terminal for KDE in the style of Guake for GNOME, Tilda or the terminal used in Quake
+Yakuake is a top-down terminal for KDE in the style of Guake for GNOME, Tilda, or the terminal used in Quake
 
 [https://www.youtube.com/watch?v=FPT1nJP8ogw&ab_channel=StefanoBiancorosso](https://www.youtube.com/watch?v=FPT1nJP8ogw&ab_channel=StefanoBiancorosso)
 
@@ -145,7 +146,7 @@ sudo apt install yakuake
 
 ## Docker
 
-Official link for installation:
+The official installation link is:
 
 [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
 
@@ -193,17 +194,17 @@ Official link for installation:
     sudo docker run hello-world
     ```
 
-Follow the post install tutorial, to use Docker without `sudo` command ([Linux postinstall](https://docs.docker.com/engine/install/linux-postinstall/))
+Follow this Linux postinstall tutorial, to use Docker without `sudo` command ([Linux postinstall](https://docs.docker.com/engine/install/linux-postinstall/))
 
 ### Troubleshooting
 
-If in the end of installation you get the message below:
+If at the end of the installation you get the message below:
 
 ```bash
 docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.
 ```
 
-Try to start the Docker service:
+Try to start the Docker service using:
 
 ```bash
 systemctl start docker
