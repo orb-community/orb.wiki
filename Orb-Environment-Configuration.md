@@ -1,13 +1,13 @@
 # Orb Environment Configuration
 
-Before start this tutorial, make sure that you have installed all the dependencies below:
+Before starting this tutorial, make sure that you have installed all the dependencies below:
 
 - Docker Engine
 - Docker-compose
 - Golang version 1.15 above
 - Git
 
-Make sure that you already uploaded your ssh public key to github.
+Make sure that you already uploaded your ssh public key to GitHub.
 
 Create a folder Projects/NS1 in your home directory
 
@@ -44,13 +44,13 @@ Make sure that you're on develop branch, if not, checkout to develop with the co
 git checkout develop
 ```
 
-Update your project with the last changes, that may exists on git server with the command
+Update your project with the last changes, that may exist on git server with the command
 
 ```bash
 git pull origin develop
 ```
 
-If everything works right, than you're ready to start the project. Use the commands bellow, and wait for the finish.
+If everything works right then you're ready to start the project. Use the commands below, and wait for the finish.
 
 ```bash
 make cleandocker
@@ -72,7 +72,7 @@ On Run/Debug Configuration, choose the WSL - Ubuntu, and choose the "Build on re
 
 [https://intellij-support.jetbrains.com/hc/en-us/community/posts/360009409039-Unable-to-save-settings-Failed-to-save-settings-Please-restart-PyCharm](https://intellij-support.jetbrains.com/hc/en-us/community/posts/360009409039-Unable-to-save-settings-Failed-to-save-settings-Please-restart-PyCharm)
 
-I discovered what happened, When I was using docker over WSL and the project was on ubuntu filesystem. The docker changed the owner of the folder `.idea` to root. And that was not allowing to save anything from the windows perspective over WSL. Changing the folder back to my user been owner fixed the issue.
+I discovered what happened. When I was using Docker over WSL and the project was on ubuntu filesystem. The Docker changed the owner of the folder `.idea` to root blocking me to save anything from the Windows perspective over WSL. Changing the folder user owner to my own account fixed the issue.
 
 ```bash
 chown -R <user>.<user> .idea
@@ -80,7 +80,7 @@ chown -R <user>.<user> .idea
 
 Test
 
-To run the tests, on orb directory, use the command below:
+To run the tests, on the Orb directory, use the command below:
 
 ```bash
 make test
