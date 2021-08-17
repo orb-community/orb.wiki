@@ -1,0 +1,17 @@
+<img src="https://github.com/ns1labs/orb/raw/develop/docs/images/ORB-logo-black@3x.png" width="290">
+
+# Orb Wiki
+
+* [Home](https://github.com/ns1labs/orb/wiki)
+* [About Orb](https://github.com/ns1labs/orb/wiki/About-Orb)
+* [File an issue](https://github.com/ns1labs/orb/issues/new)
+* [Public work board](https://github.com/ns1labs/orb/projects/1)
+* Start a [Discussion](https://github.com/ns1labs/orb/discussions)
+* [Chat](https://join.slack.com/t/ns1labs/shared_invite/zt-qqsm5cb4-9fsq1xa~R3h~nX6W0sJzmA) on Slack
+
+## Architecture
+
+* [Common Patterns](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns)
+* [Concepts](https://github.com/ns1labs/orb/wiki/Architecture:-Concepts)
+* [Fleet](https://github.com/ns1labs/orb/wiki/Architecture:-Fleet)
+* [Sinks](https://github.com/ns1labs/orb/wiki/Architecture:-Sinks)
