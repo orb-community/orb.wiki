@@ -25,5 +25,5 @@
 
 ## Tests
 
-* [Test Scenarios](https://github.com/ns1labs/orb/wiki/Test-Scenarios)
 * [Test Strategy](https://github.com/ns1labs/orb/wiki/Test-Strategy)
+* [Test Scenarios](https://github.com/ns1labs/orb/wiki/Test-Scenarios)
