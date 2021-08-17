@@ -6,8 +6,8 @@
 * [About Orb](https://github.com/ns1labs/orb/wiki/About-Orb)
 * [File an issue](https://github.com/ns1labs/orb/issues/new)
 * [Public work board](https://github.com/ns1labs/orb/projects/1)
-* Start a [Discussion](https://github.com/ns1labs/orb/discussions)
-* [Chat](https://join.slack.com/t/ns1labs/shared_invite/zt-qqsm5cb4-9fsq1xa~R3h~nX6W0sJzmA) on Slack
+* [Start a Discussion](https://github.com/ns1labs/orb/discussions)
+* [Join us on Slack](https://join.slack.com/t/ns1labs/shared_invite/zt-qqsm5cb4-9fsq1xa~R3h~nX6W0sJzmA)
 
 ## Architecture
 
