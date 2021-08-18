@@ -1,7 +1,7 @@
 # 1. Scope and Overview <br>
-This document aims to expose the testing strategy outlined for the Orb project, a new kind of observability platform that helps operators, developers, and end users understand their networks, distributed applications, and traffic flows in real time. The people involved in the processes described below are the developers, the QAs, the management and the PO. <br>
+This document aims to expose the testing strategy outlined for the Orb project. The people involved in the processes described below are the developers, the QAs, the management and the PO. <br>
 # 2. Test Approach <br>
-### 2.1 Unity test: <br>
+### 2.1 Unit test: <br>
  - Automated process; <br>
  - Has to guarantee functionality of the code, with each function tested; <br>
  - Carried by the developers. <br>
@@ -21,7 +21,7 @@ This document aims to expose the testing strategy outlined for the Orb project, 
  - Carried by the QA. <br>
 #### - 2.4.2 Second step: <br>
  - Automated process <br>
- - This step aims to automate some UI test scenarios in order to in order to expedite and improve the releases quality; <br>
+ - This step aims to automate some UI test scenarios in order to expedite and improve the releases quality; <br>
  - Carried by the QA. <br>
  
 # 3. Test Environment <br>
