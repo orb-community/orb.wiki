@@ -8,8 +8,16 @@ This microservice is responsible for:
 
 * Agent Policy management
   * `/policies/agent` User facing CRUD management of Agent Policies
+  * produce system events during dataset CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
+  * expose gRPC API for policy retrieval by other services
 * Dataset management
   * `/policies/dataset` User facing CRUD management of Datasets
+  * produce system events during dataset CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on dataset events
+  * consult Sink service via gRPC to verify Sink ID
+  * consult Fleet service via gRPC to verify Agent Group ID
+  * verify agent policy ID
+  * expose gRPC API for dataset ID to sink ID mapping for sink services. This is so that sink consumers (like Prometheus) know which in configuration to use for which dataset
+
 
 ## Agent Policy Data Model
 | DB Field | JSON Field | Public | ReadOnly | Description |
