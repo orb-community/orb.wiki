@@ -10,6 +10,7 @@ This microservice is responsible for:
   * `/policies/agent` User facing CRUD management of Agent Policies
   * produce system events during policy CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
   * expose [gRPC API](https://github.com/ns1labs/orb/blob/develop/policies/pb/policies.proto) for policy retrieval by other services
+  * responsible for understanding the available pktvisor input modules, handler modules, and their configuration options so that they can be exposed to the UI and verified during CRU operations
 * Dataset management
   * `/policies/dataset` User facing CRUD management of Datasets
   * produce system events during dataset CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on dataset events
