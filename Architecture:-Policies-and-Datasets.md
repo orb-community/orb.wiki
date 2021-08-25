@@ -8,7 +8,7 @@ This microservice is responsible for:
 
 * Agent Policy management
   * `/policies/agent` User facing CRUD management of Agent Policies
-  * produce system events during dataset CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
+  * produce system events during policy CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
   * expose gRPC API for policy retrieval by other services
 * Dataset management
   * `/policies/dataset` User facing CRUD management of Datasets
