@@ -7,9 +7,9 @@
 This microservice is responsible for:
 
 * Agent Policy management
-  * one
+  * `/policies/agent` User facing CRUD management of Agent Policies
 * Dataset management
-  * two
+  * `/policies/dataset` User facing CRUD management of Datasets
 
 ## Agent Policy Data Model
 | DB Field | JSON Field | Public | ReadOnly | Description |
