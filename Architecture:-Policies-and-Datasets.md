@@ -18,6 +18,9 @@ This microservice is responsible for:
 * [Dataset](https://github.com/ns1labs/orb/blob/develop/RFCs/2021-04-16-5-orb-data-model.md#orb-datasets) management
   * `/policies/dataset` User facing CRUD management of Datasets
   * produce system events during dataset CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on dataset events
+    * Create: validate. send Dataset RPC to agent group channel ID
+    * Update: only tags and sinks can change so no agent comms
+    * Delete: send dataset revoke over group channel ID
   * consult Sink service via gRPC to verify Sink ID
   * consult Fleet service via gRPC to verify Agent Group ID
   * verify agent policy ID
@@ -44,8 +47,8 @@ This microservice is responsible for:
 | `id` | `id` | X | X | UUIDv4 |
 | `mf_owner_id` |  |  |  | UUIDv4 tenant owner ID |
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
-| `agent_group_id` | `agent_group_id` | X |  | UUIDv4 agent group ID |
-| `agent_policy_id` | `agent_policy_id` | X |  | UUIDv4 agent policy ID |
+| `agent_group_id` | `agent_group_id` | X |  | UUIDv4 agent group ID. cannot be updated once created. |
+| `agent_policy_id` | `agent_policy_id` | X |  | UUIDv4 agent policy ID. cannot be updated once created. |
 | `sink_id` | `sink_id` | X |  | array of UUIDv4 sink ID |
 | `valid` | `valid` | X | X | Boolean field indicating whether the dataset is valid (based on the validity of its components) |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
