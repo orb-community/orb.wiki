@@ -27,14 +27,11 @@ This microservice is responsible for:
 | `id` | `id` | X | X | UUIDv4 |
 | `mf_owner_id` |  |  |  | UUIDv4 tenant owner ID |
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
-
 | `backend` | `backend` | X | | Agent backend this policy is for (e.g. `pktvisor`). Cannot change after creation. |
 | `version` | `version` | X | | A monotonically increasing counter starting at 0 on creation and increasing with each policy update |
 | `policy` | `policy` | X |  | JSON: Agent backend specific policy data |
-
-| `tags` | `orb_tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
+| `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
-
 
 
 ## Dataset Data Model
