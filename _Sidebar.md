@@ -15,7 +15,7 @@
 * [Concepts](https://github.com/ns1labs/orb/wiki/Architecture:-Concepts)
 * [Fleet](https://github.com/ns1labs/orb/wiki/Architecture:-Fleet)
 * [Sinks](https://github.com/ns1labs/orb/wiki/Architecture:-Sinks)
-* [Policies](https://github.com/ns1labs/orb/wiki/Architecture:-Polices-and-Datasets)
+* [Policies](https://github.com/ns1labs/orb/wiki/Architecture:-Policies-and-Datasets)
 
 ## Development
 
