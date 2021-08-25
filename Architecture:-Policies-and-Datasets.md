@@ -53,3 +53,19 @@ This microservice is responsible for:
 | `valid` | `valid` | X | X | Boolean field indicating whether the dataset is valid (based on the validity of its components) |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
+
+## Policy Feature Data Model
+* `backend` String field of the name of the backend. Used when creating new agent policies in the `backend` field
+* `description` Text field of the description of the agent backend
+* `config` A JSON object of a description the backend configuration key/values that the UI should collect.
+
+```
+[
+{
+ "title": "Remote Host,
+ "type": "string",
+ "name": "remote_host"
+},
+...
+]
+```
