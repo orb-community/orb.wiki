@@ -12,7 +12,7 @@ This microservice is responsible for:
   * produce system events during policy CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
   * expose [gRPC API](https://github.com/ns1labs/orb/blob/develop/policies/pb/policies.proto) for policy retrieval by other services
   * responsible for understanding the available agent backend (e.g. pktvisor) input modules, handler modules, and their configuration options so that they can be exposed to the UI and verified during CRU operations
-* Dataset management
+* [Dataset](https://github.com/ns1labs/orb/blob/develop/RFCs/2021-04-16-5-orb-data-model.md#orb-datasets) management
   * `/policies/dataset` User facing CRUD management of Datasets
   * produce system events during dataset CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on dataset events
   * consult Sink service via gRPC to verify Sink ID
