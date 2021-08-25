@@ -6,7 +6,7 @@
 
 This microservice is responsible for:
 
-* Agent Policy management
+* [Agent Policy](https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-76-collection-policies.md) management
   * `/policies/agent` User facing CRUD management of Agent Policies
   * `/features/policies` User facing list of agent backends (e.g. pktvisor) and available modules and configuration options
   * produce system events during policy CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
