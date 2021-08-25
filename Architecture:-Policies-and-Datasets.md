@@ -27,8 +27,9 @@ This microservice is responsible for:
 | `id` | `id` | X | X | UUIDv4 |
 | `mf_owner_id` |  |  |  | UUIDv4 tenant owner ID |
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
+| `description` | `description` | X |  | Description |
 | `backend` | `backend` | X | | Agent backend this policy is for (e.g. `pktvisor`). Cannot change after creation. |
-| `version` | `version` | X | | A monotonically increasing counter starting at 0 on creation and increasing with each policy update |
+| `version` | `version` | X | X | A monotonically increasing counter starting at 0 on creation and increasing with each policy update |
 | `policy` | `policy` | X |  | JSON: Agent backend specific policy data |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
@@ -40,6 +41,8 @@ This microservice is responsible for:
 | `id` | `id` | X | X | UUIDv4 |
 | `mf_owner_id` |  |  |  | UUIDv4 tenant owner ID |
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
-| `description` | `description` | X |  | Description |
+| `agent_group_id` | `agent_group_id` |  |  | UUIDv4 agent group ID |
+| `agent_policy_id` | `agent_policy_id` |  |  | UUIDv4 agent policy ID |
+| `sink_id` | `sink_id` |  |  | array of UUIDv4 sink ID |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
