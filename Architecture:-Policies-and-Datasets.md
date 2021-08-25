@@ -8,6 +8,7 @@ This microservice is responsible for:
 
 * Agent Policy management
   * `/policies/agent` User facing CRUD management of Agent Policies
+  * `/features/policies` User facing list of agent backends (e.g. pktvisor) and available modules and configuration options
   * produce system events during policy CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
   * expose [gRPC API](https://github.com/ns1labs/orb/blob/develop/policies/pb/policies.proto) for policy retrieval by other services
   * responsible for understanding the available pktvisor input modules, handler modules, and their configuration options so that they can be exposed to the UI and verified during CRU operations
