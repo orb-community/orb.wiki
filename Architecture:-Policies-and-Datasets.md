@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/ns1labs/orb/develop/docs/images/OrbArchitecturePolicy.png" width="800">
 
-## Policy Service ([orb-fleet](https://github.com/ns1labs/orb/tree/develop/fleet))
+## Policy Service ([orb-policies](https://github.com/ns1labs/orb/tree/develop/policies))
 
 This microservice is responsible for:
 
