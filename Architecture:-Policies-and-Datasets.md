@@ -10,6 +10,9 @@ This microservice is responsible for:
   * `/policies/agent` User facing CRUD management of Agent Policies
   * `/features/policies` User facing list of agent backends (e.g. pktvisor) and available modules and configuration options
   * produce system events during policy CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
+    * Create: no agent comms action since policy is not in a dataset yet
+    * Update: if policy is used in any datasets, send policy update RPC over group channel ID for each dataset
+    * Delete: if policy is used in any datasets, set Dataset to Invalid and send dataset revoke over group channel ID for each dataset
   * expose [gRPC API](https://github.com/ns1labs/orb/blob/develop/policies/pb/policies.proto) for policy retrieval by other services
   * responsible for understanding the available agent backend (e.g. pktvisor) input modules, handler modules, and their configuration options (so that they can be exposed to the UI and verified during CRU operations. See related [pktvisor RFC](https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
 * [Dataset](https://github.com/ns1labs/orb/blob/develop/RFCs/2021-04-16-5-orb-data-model.md#orb-datasets) management
