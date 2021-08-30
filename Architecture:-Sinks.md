@@ -32,14 +32,43 @@ Sink Feature Data Model
 * `config` A JSON object of a description the backend configuration key/values that the UI should collect.
 
 ```
-[
-{
- "title": "Remote Host,
- "type": "string",
- "name": "remote_host"
-},
-...
-]
+const SETTINGS_EXAMPLE = {
+  prometheus: [
+    {
+      type: 'text',
+      input: 'text',
+      title: 'Remote Host',
+      name: 'remote_host',
+      required: true,
+    },
+    {
+      type: 'text',
+      input: 'text',
+      title: 'Username',
+      name: 'username',
+      required: true,
+    },
+    {
+      type: 'password',
+      input: 'text',
+      title: 'Password',
+      name: 'password',
+      required: true,
+    },
+    {
+      input: 'select',
+      title: 'Select something',
+      name: 'Select ',
+      options: [
+        {
+          value: 'opt-1',
+          label: 'Opt 1',
+        },
+      ],
+      required: true,
+    },
+  ],
+};
 ```
 
 ## Backend Sink Handler Services
