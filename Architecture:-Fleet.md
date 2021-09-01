@@ -39,9 +39,11 @@ This microservice is responsible for:
   }
 ]
 ```
- 
-    * GET `/agents/backend/pktvisor/inputs` retrieve list of Inputs available across current agents (see https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
-    * GET `/agents/backend/pktvisor/handlers` retrieve list of Handlers available across current agents (see https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
+
+
+   * GET `/agents/backend/pktvisor/inputs` retrieve list of Inputs available across current agents (see https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
+   * GET `/agents/backend/pktvisor/handlers` retrieve list of Handlers available across current agents (see https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
+
 * Agent Group management
   * `/agent_groups` User facing CRUD management of Agents Groups
   * provide gRPC service that allows policy service to verify agent groups during policy creation
