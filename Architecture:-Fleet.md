@@ -15,6 +15,12 @@ This microservice is responsible for:
   * `/agents` User facing CRUD management of Agents
   * especially bootstrapping a new agent to receive connection information (id, channel, key)
   * interact with mainflux things service (1:1 between agent and thing, and between agent and channel), maintaining things, channels, and their connection
+* Agent Backend capabilities management
+  * GET `/agents/backend` endpoint for getting a list of agent backends (initially just `pktvisor`)
+  * GET `/agents/backend/{backend}/` custom endpoints per backend
+    * GET `/agents/backend/pktvisor/taps` retrieve list of Taps available from current agents (see https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-75-taps.md)
+    * GET `/agents/backend/pktvisor/inputs` retrieve list of Inputs available across current agents (see https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
+    * GET `/agents/backend/pktvisor/handlers` retrieve list of Handlers available across current agents (see https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
 * Agent Group management
   * `/agent_groups` User facing CRUD management of Agents Groups
   * provide gRPC service that allows policy service to verify agent groups during policy creation
