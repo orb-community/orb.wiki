@@ -31,7 +31,7 @@ This microservice is responsible for:
   {"name": "anycast_dns",
    "input_type": "pcap",
    "agents": {
-     "count": 12
+     "total": 12
    }
   }
 ]
