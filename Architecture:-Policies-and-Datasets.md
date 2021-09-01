@@ -8,13 +8,12 @@ This microservice is responsible for:
 
 * [Agent Policy](https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-76-collection-policies.md) management
   * `/policies/agent` User facing CRUD management of Agent Policies
-  * `/features/policies` User facing list of agent backends (e.g. pktvisor) and available modules and configuration options
   * produce system events during policy CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on policy events
     * Create: no agent comms action since policy is not in a dataset yet
     * Update: if policy is used in any datasets, send policy update RPC over group channel ID for each dataset
     * Delete: if policy is used in any datasets, set Dataset to Invalid and send dataset revoke over group channel ID for each dataset
   * expose [gRPC API](https://github.com/ns1labs/orb/blob/develop/policies/pb/policies.proto) for policy retrieval by other services
-  * responsible for understanding the available agent backend (e.g. pktvisor) input modules, handler modules, and their configuration options (so that they can be exposed to the UI and verified during CRU operations. See related [pktvisor RFC](https://github.com/ns1labs/pktvisor/blob/develop/RFCs/2021-04-16-77-module-reflection.md)
+  * consult Fleet service via gRPC to retrieve available agent backend capabilities (e.g. pktvisor taps, inputs, handlers) for policy verification
 * [Dataset](https://github.com/ns1labs/orb/blob/develop/RFCs/2021-04-16-5-orb-data-model.md#orb-datasets) management
   * `/policies/dataset` User facing CRUD management of Datasets
   * produce system events during dataset CRUD actions for consumption by other microservices, esp Fleet which communicates with the agents on dataset events
@@ -54,9 +53,5 @@ This microservice is responsible for:
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
 
-## Policy Feature Data Model
-* `backend` String field of the name of the backend. Used when creating new agent policies in the `backend` field
-* `description` Text field of the description of the agent backend
-* `config` A JSON object of a description the backend capabilities and configuration key/values that the UI should collect.
 
 
