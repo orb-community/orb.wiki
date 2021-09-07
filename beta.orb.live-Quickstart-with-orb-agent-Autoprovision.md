@@ -33,7 +33,7 @@ curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
     "issued_at": "2021-09-07T15:29:49.70146088Z"
 }
 ```
-5. ***Currently this token allows access to all API functionality, not just provisioning!*** You can revoke this permanent token at any time with the following call, using the `id` field above:
+5. ***Currently the permanent token allows access to all API functionality, not just provisioning!*** You can revoke this permanent token at any time with the following call, using the `id` field above:
 ```bash
 curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/PERMANENT_TOKEN_ID' \
 --header 'Authorization: SESSION_TOKEN'
