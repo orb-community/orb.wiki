@@ -40,7 +40,7 @@ curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_
 ```
 7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name:
 ```bash
-docker pull ns1labs/org-agent
+docker pull ns1labs/orb-agent
 ```
 ```bash
 docker run --rm  --net=host \
