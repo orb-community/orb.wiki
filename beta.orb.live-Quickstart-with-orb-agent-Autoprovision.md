@@ -6,8 +6,8 @@
 curl --location --request POST 'https://beta.orb.live/api/v1/tokens' \
 --header 'Content-Type: application/json' \
 --data-raw '{
-"email": "EMAIL_ADDRESS",
-"password": "PASSWORD"
+"email": "<EMAIL_ADDRESS>",
+"password": "<PASSWORD>"
 }'
 ```
 3. The output from creating a session token looks like this:
@@ -16,16 +16,16 @@ curl --location --request POST 'https://beta.orb.live/api/v1/tokens' \
     "token": "SESSION_TOKEN"
 }
 ```
-3. Because session tokens expire after 24 hours, you can create a permanent API token for agent provisioning by using the `SESSION_TOKEN` above:
+4. Because session tokens expire after 24 hours, you can create a permanent API token for agent provisioning by using the `SESSION_TOKEN` above:
 ```bash
 curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
---header 'Authorization: SESSION_TOKEN' \
+--header 'Authorization: <SESSION_TOKEN>' \
 --header 'Content-Type: application/json' \
 --data-raw '{
 "type": 2
 }'
 ```
-4. The output from creating a `PERMANENT_TOKEN` looks like the following. Please take note of the `id` (used later to revoke) and the `value` (the permanent API token)
+5. The output from creating a `PERMANENT_TOKEN` looks like the following. Please take note of the `id` (used later to revoke) and the `value` (the permanent API token)
 ```json
 {
     "id": "710c6a92-b463-42ec-bf24-8ae24eb13081",
@@ -33,9 +33,16 @@ curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
     "issued_at": "2021-09-07T15:29:49.70146088Z"
 }
 ```
-5. ***Currently the permanent token allows access to all API functionality, not just provisioning!*** You can revoke this permanent token at any time with the following call, using the `id` field above:
+6. ***Currently the permanent token allows access to all API functionality, not just provisioning!*** You can revoke this permanent token at any time with the following call, using the `id` field above:
 ```bash
-curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/PERMANENT_TOKEN_ID' \
---header 'Authorization: SESSION_TOKEN'
+curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_ID>' \
+--header 'Authorization: <SESSION_TOKEN>'
+```
+7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN`:
+```bash
+docker pull ns1labs/org-agent
+```
+```bash
+docker run --rm  --net=host -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> -e ORB_CLOUD_API_ADDRESS=https://beta.orb.live ns1labs/orb-agent
 ```
 
