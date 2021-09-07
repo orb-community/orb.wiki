@@ -1,7 +1,7 @@
 
 
 1. If not registered, register a new account with email address and password at https://beta.orb.live/auth/register
-1. Create a `SESSION_TOKEN` with the `EMAIL_ADDRESS` and `PASSWORD` from registration: 
+2. Create a `SESSION_TOKEN` with the `EMAIL_ADDRESS` and `PASSWORD` from registration: 
 ```bash
 curl --location --request POST 'https://beta.orb.live/api/v1/tokens' \
 --header 'Content-Type: application/json' \
@@ -9,6 +9,12 @@ curl --location --request POST 'https://beta.orb.live/api/v1/tokens' \
 "email": "EMAIL_ADDRESS",
 "password": "PASSWORD"
 }'
+```
+3. The output from creating a session token looks like this:
+```json
+{
+    "token": "SESSION_TOKEN"
+}
 ```
 3. Because session tokens expire after 24 hours, you can create a permanent API token for agent provisioning by using the `SESSION_TOKEN` above:
 ```bash
