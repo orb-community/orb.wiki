@@ -43,9 +43,10 @@ curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_
 docker pull ns1labs/org-agent
 ```
 ```bash
-docker run --rm  --net=host -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
--e ORB_CLOUD_API_ADDRESS=https://beta.orb.live -e \
-ORB_CLOUD_MQTT_ADDRESS=tls://beta.orb.live:8883 \
+docker run --rm  --net=host \
+-e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
+-e ORB_CLOUD_API_ADDRESS=https://beta.orb.live \
+-e ORB_CLOUD_MQTT_ADDRESS=tls://beta.orb.live:8883 \
 -e ORB_CLOUD_CONFIG_AGENT_NAME=myagent1 \
 ns1labs/orb-agent
 ```
