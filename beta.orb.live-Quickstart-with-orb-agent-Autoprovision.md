@@ -1,4 +1,4 @@
-These are the instructions for creating an account on https://beta.orb.live including auto provisioning an orb-agent.
+
 
 1. If not registered, register a new account with email address and password at https://beta.orb.live/auth/register
 1. Create a `SESSION_TOKEN` with the `EMAIL_ADDRESS` and `PASSWORD` from registration: 
