@@ -38,7 +38,7 @@ curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
 curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_ID>' \
 --header 'Authorization: <SESSION_TOKEN>'
 ```
-7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN`:
+7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name:
 ```bash
 docker pull ns1labs/org-agent
 ```
