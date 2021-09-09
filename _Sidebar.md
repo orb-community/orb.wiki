@@ -4,6 +4,7 @@
 
 * [Home](https://github.com/ns1labs/orb/wiki)
 * [About Orb](https://github.com/ns1labs/orb/wiki/About-Orb)
+* [Installation](https://github.com/ns1labs/orb-helm/tree/main/charts/orb)
 * [File an issue](https://github.com/ns1labs/orb/issues/new)
 * [Public work board](https://github.com/ns1labs/orb/projects/2)
 * [Start a Discussion](https://github.com/ns1labs/orb/discussions)
