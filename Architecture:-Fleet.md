@@ -33,6 +33,7 @@ This microservice is responsible for:
 [
   {"name": "anycast_dns",
    "input_type": "pcap",
+   "config_predefined": [ "iface" ],
    "agents": {
      "total": 12
    }
