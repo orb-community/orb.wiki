@@ -78,3 +78,29 @@ This microservice is responsible for:
 | `mf_channel_id` | `channel_id` |  | X | Communication channel ID (UUIDv4), unique to this group and created at group creation |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
+
+
+## Agent Capabilities
+```
+            "agent_metadata": {
+                "backends": {
+                    "pktvisor": {
+                        "data": {
+                            "taps": {
+                                "mydefault": {
+                                    "config": {
+                                        "iface": "en0"
+                                    },
+                                    "input_type": "pcap",
+                                    "interface": "visor.module.input/1.0"
+                                }
+                            }
+                        },
+                        "version": "3.3.0-develop"
+                    }
+                },
+                "orb_agent": {
+                    "version": "1.0.0-develop"
+                }
+            },
+```
