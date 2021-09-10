@@ -20,7 +20,7 @@ Sink Data Model
 * `name` A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field
 * `description` Text field
 * `tags` [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field
-* `status` String field indicating status of this sink: `active` or `error` (read only)
+* `state` String field indicating state of this sink: `active` or `error` (read only)
 * `error` Text field indicating error message if status is error (read only)
 * `backend` String field indicating the sink backend to use. Must match a backend from `/features/sinks`. Cannot change once created.
 * `config` An JSON object representing backend specific configuration information
