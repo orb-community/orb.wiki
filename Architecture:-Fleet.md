@@ -62,7 +62,7 @@ This microservice is responsible for:
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
 | `agent_metadata` | `agent_metadata` | X | X | JSON object sent in by the agent representing its Capabilities |
 | `state` | `state` | X | X | Current connection status of the agent, one of: 'new', 'online', 'offline', 'stale', 'removed' |
-| `error_state` | `error_state` | X | X | Boolean which indicates whether the agent is in an error state or not |
+| `error_state` | `error_state` | X | X | Boolean which indicates whether the agent is in an error state or not. Heartbeat data contains error information. |
 | `last_hb_data` | `last_hb_data` | X | X | JSON object sent in by the agent as its last heartbeat |
 | `ts_last_hb` | `ts_last_hb` | X | X | A time stamp of the last heartbeat that was received |
 
