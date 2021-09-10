@@ -9,7 +9,7 @@ This microservice is responsible for:
 * Agent communications ([RPC list here](https://github.com/ns1labs/orb/blob/develop/fleet/comms_rpc.go))
   * process client RPC requests (e.g. request for policies)
   * send control plane RPC requests (e.g. list of groups an agent belongs to)
-  * process heartbeats and capabilities from agents, maintain information about their state
+  * process heartbeats and capabilities from agents, maintain information about their state such as which policies are active and whether any are in an error state
   * consume system events from policy service to send agents policy updates in real time according to their group membership
 * Agent management
   * `/agents` User facing CRUD management of Agents
