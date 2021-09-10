@@ -60,7 +60,6 @@ This microservice is responsible for:
 | `agent_tags` | `agent_tags` | X | X | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: sent in by the agent when it connects |
 | `orb_tags` | `orb_tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
-
 | `agent_metadata` | `agent_metadata` | X | X | JSON object sent in by the agent representing its Capabilities |
 | `state` | `state` | X | X | Current connection status of the agent, one of: 'new', 'online', 'offline', 'stale', 'removed' |
 | `error_state` | `error_state` | X | X | Boolean which indicates whether the agent is in an error state or not |
