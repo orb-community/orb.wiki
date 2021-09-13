@@ -51,7 +51,7 @@ visor:
 
 orb:
   db:
-    file: /usr/local/orb/org-agent.db
+    file: /usr/local/orb/orb-agent.db
   tags:
     region: EU
     pop: ams02
