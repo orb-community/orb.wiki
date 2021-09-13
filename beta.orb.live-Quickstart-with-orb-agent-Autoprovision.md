@@ -38,7 +38,7 @@ curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
 curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_ID>' \
 --header 'Authorization: <SESSION_TOKEN>'
 ```
-6. Create orb and taps config
+6. Create orb and taps, for example `/local/orb/config.yaml`
 ```yaml
 version: "1.0"
 
@@ -60,7 +60,8 @@ orb:
 docker pull ns1labs/orb-agent
 ```
 ```bash
-docker run --rm  --net=host \
+docker run -v /local/orb:/etc/orb/ --rm --net=host \
+-e ORB_DB_FILE=/etc/orb/orb-agent.db \
 -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
 -e ORB_CLOUD_API_ADDRESS=https://beta.orb.live \
 -e ORB_CLOUD_MQTT_ADDRESS=tls://beta.orb.live:8883 \
