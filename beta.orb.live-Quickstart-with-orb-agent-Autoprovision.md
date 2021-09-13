@@ -66,11 +66,11 @@ orb:
 ```
 7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name and orb tags. If you don't set the agent name, it will attempt to use host name. You must mount the directory to save agent state database, and the config file:
 ```bash
-docker pull ns1labs/orb-agent
+docker pull ns1labs/orb-agent:develop
 ```
 ```bash
 docker run -v /local/orb:/usr/local/orb/ --rm --net=host \
 -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
-ns1labs/orb-agent -c /usr/local/orb/config.yaml
+ns1labs/orb-agent:develop -c /usr/local/orb/config.yaml
 ```
 
