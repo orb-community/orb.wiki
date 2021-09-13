@@ -71,6 +71,6 @@ docker pull ns1labs/orb-agent
 ```bash
 docker run -v /local/orb:/usr/local/orb/ --rm --net=host \
 -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
-ns1labs/orb-agent
+ns1labs/orb-agent -c /usr/local/orb/config.yaml
 ```
 
