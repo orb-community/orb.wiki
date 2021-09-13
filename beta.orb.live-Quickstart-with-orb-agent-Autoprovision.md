@@ -57,8 +57,8 @@ orb:
     pop: ams02
     node_type: dns
   cloud:
-    agent:
-      name: myagent1
+    config:
+      agent_name: myagent1
     api:
       address: https://beta.orb.live
     mqtt:
