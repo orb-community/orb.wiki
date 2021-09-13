@@ -50,11 +50,15 @@ visor:
         iface: "eth0"
 
 orb:
+  db:
+    file: /usr/local/orb/org-agent.db
   tags:
     region: EU
     pop: ams02
     node_type: dns
   cloud:
+    agent:
+      name: myagent1
     api:
       address: https://beta.orb.live
     mqtt:
@@ -66,9 +70,7 @@ docker pull ns1labs/orb-agent
 ```
 ```bash
 docker run -v /local/orb:/usr/local/orb/ --rm --net=host \
--e ORB_DB_FILE=/usr/local/orb/orb-agent.db \
 -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
--e ORB_CLOUD_CONFIG_AGENT_NAME=myagent1 \
 ns1labs/orb-agent
 ```
 
