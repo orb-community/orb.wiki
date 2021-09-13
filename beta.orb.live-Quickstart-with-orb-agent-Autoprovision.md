@@ -38,7 +38,24 @@ curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
 curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_ID>' \
 --header 'Authorization: <SESSION_TOKEN>'
 ```
-7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name:
+6. Create orb and taps config
+```yaml
+version: "1.0"
+
+visor:
+  taps:
+    ethernet:
+      input_type: pcap
+      config:
+        iface: "eth0"
+
+orb:
+  tags:
+    region: EU
+    pop: ams02
+    node_type: dns
+```
+7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name. You must mount the directory to save agent state database, and the config file:
 ```bash
 docker pull ns1labs/orb-agent
 ```
