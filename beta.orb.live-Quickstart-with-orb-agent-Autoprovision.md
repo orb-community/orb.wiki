@@ -38,7 +38,7 @@ curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
 curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_ID>' \
 --header 'Authorization: <SESSION_TOKEN>'
 ```
-6. Create config for orb and pktvisor taps, for example `/local/orb/config.yaml`
+6. Create config for orb and pktvisor taps, for example `/local/orb/agent.yaml`
 ```yaml
 version: "1.0"
 
@@ -71,6 +71,6 @@ docker pull ns1labs/orb-agent:develop
 ```bash
 docker run -v /local/orb:/usr/local/orb/ --rm --net=host \
 -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
-ns1labs/orb-agent:develop -d -c /usr/local/orb/config.yaml
+ns1labs/orb-agent:develop -d -c /usr/local/orb/agent.yaml
 ```
 
