@@ -38,7 +38,7 @@ curl --location --request POST 'https://beta.orb.live/api/v1/keys' \
 curl --location --request DELETE 'beta.orb.live:80/api/v1/keys/<PERMANENT_TOKEN_ID>' \
 --header 'Authorization: <SESSION_TOKEN>'
 ```
-6. Create orb and taps, for example `/local/orb/config.yaml`
+6. Create config for orb and pktvisor taps, for example `/local/orb/config.yaml`
 ```yaml
 version: "1.0"
 
@@ -54,17 +54,20 @@ orb:
     region: EU
     pop: ams02
     node_type: dns
+  cloud:
+    api:
+      address: https://beta.orb.live
+    mqtt:
+      address: tls://beta.orb.live:8883
 ```
 7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name. You must mount the directory to save agent state database, and the config file:
 ```bash
 docker pull ns1labs/orb-agent
 ```
 ```bash
-docker run -v /local/orb:/etc/orb/ --rm --net=host \
--e ORB_DB_FILE=/etc/orb/orb-agent.db \
+docker run -v /local/orb:/usr/local/orb/ --rm --net=host \
+-e ORB_DB_FILE=/usr/local/orb/orb-agent.db \
 -e ORB_CLOUD_API_TOKEN=<PERMANENT_TOKEN> \
--e ORB_CLOUD_API_ADDRESS=https://beta.orb.live \
--e ORB_CLOUD_MQTT_ADDRESS=tls://beta.orb.live:8883 \
 -e ORB_CLOUD_CONFIG_AGENT_NAME=myagent1 \
 ns1labs/orb-agent
 ```
