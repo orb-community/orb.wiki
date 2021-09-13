@@ -64,7 +64,7 @@ orb:
     mqtt:
       address: tls://beta.orb.live:8883
 ```
-7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name. You must mount the directory to save agent state database, and the config file:
+7. You can now pull and run `ns1labs/orb-agent` to auto provision, substituting in the `PERMANENT_TOKEN` and optionally configuring agent name (if you don't set the agent name, it will attempt to use host name). You must mount the directory to save agent state database, and the config file:
 ```bash
 docker pull ns1labs/orb-agent
 ```
