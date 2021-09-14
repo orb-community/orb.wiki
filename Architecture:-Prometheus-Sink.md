@@ -1,2 +1,0 @@
-
-The `prom-sink` service is a horizontally scalable message consuming service which consumes Agent policy output, translates it to prometheus format (if necessary), and sends it to a Prometheus service using `remote_write` protocol, based on a given Sink configuration.
