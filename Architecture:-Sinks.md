@@ -90,7 +90,7 @@ Current supported sink backends include:
 
 ### Prometheus Sink ([orb-prom-sink](https://github.com/ns1labs/orb/tree/develop/cmd/prom-sink))
 
-This microservices implements the integration to Prometheus time series databases using `remote_write`
+This service is a horizontally scalable message consuming service which consumes Agent policy output, translates it to Prometheus format (if necessary), and sends it to a Prometheus time series databases via `remote_write` protocol, based on a given Sink configuration.
 
 Required sink specific configuration data (must exist in `config` field):
 * `remote_host`: The remote host to remote_write the prometheus metrics to
