@@ -23,6 +23,7 @@
 * [Technology Domains](https://github.com/ns1labs/orb/wiki/Technology-Domains)
 * [Setting up the development environment](https://github.com/ns1labs/orb/wiki/Development-Environment-Configuration)
 * [Orb environment configuration](https://github.com/ns1labs/orb/wiki/Orb-Environment-Configuration)
+* [Orb UI setup and development](https://github.com/ns1labs/orb/blob/develop/ui/README.md)
 * [Repo Layout](https://github.com/ns1labs/orb/wiki/Repo-Layout)
 
 ## Tests
