@@ -90,7 +90,7 @@ Current supported sink backends include:
 
 ### Prometheus Sink Backend
 
-<img src="https://raw.githubusercontent.com/ns1labs/orb/develop/docs/images/OrbArchitectureSinksProm.png" width="1000">
+<img src="https://raw.githubusercontent.com/ns1labs/orb/develop/docs/images/OrbArchitectureSinker.png" width="1000">
 
 This backend translates agent metric output to Prometheus format, and sends it to a Prometheus time series databases via `remote_write` protocol, based on a given Sink configuration.
 
