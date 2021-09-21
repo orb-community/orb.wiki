@@ -73,6 +73,8 @@ const SETTINGS_EXAMPLE = {
 
 ## Backend Sink Handler Service [orb-sinker]
 
+<img src="https://raw.githubusercontent.com/ns1labs/orb/develop/docs/images/OrbArchitectureSinker.png" width="1000">
+
 This service consumes agent backend metric output and implements different sink backend types, able to integrate with their specific database or cloud service.
 
 This microservice is responsible for:
@@ -89,8 +91,6 @@ Current supported sink backends include:
 * `prometheus`
 
 ### Prometheus Sink Backend
-
-<img src="https://raw.githubusercontent.com/ns1labs/orb/develop/docs/images/OrbArchitectureSinker.png" width="1000">
 
 This backend translates agent metric output to Prometheus format, and sends it to a Prometheus time series databases via `remote_write` protocol, based on a given Sink configuration.
 
