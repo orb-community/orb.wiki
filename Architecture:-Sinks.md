@@ -71,11 +71,11 @@ const SETTINGS_EXAMPLE = {
 };
 ```
 
-## Backend Sink Handler Services
+## Backend Sink Handler Service [orb-sinker]
 
-These services represent the implementation of different sink types, able to integrate with their specific database or cloud service.
+This service consumes agent backend metric output and implements different sink backend types, able to integrate with their specific database or cloud service.
 
-These microservices are responsible for:
+This microservice is responsible for:
 * Backend specific sink integration functionality: communicating with the specific backend
 * Consuming appropriate metric output from the agents, handle format conversion/deserialization/decompression/etc as necessary, and sending it to the configured sink backend
 * Maintaining status of the connection to the sink backend, including indicating failure state such as unable to connect
@@ -88,11 +88,11 @@ These microservices have no user facing REST API.
 Current supported sink backends include:
 * `prometheus`
 
-### Prometheus Sink ([orb-prom-sink](https://github.com/ns1labs/orb/tree/develop/cmd/prom-sink))
+### Prometheus Sink Backend
 
 <img src="https://raw.githubusercontent.com/ns1labs/orb/develop/docs/images/OrbArchitectureSinksProm.png" width="1000">
 
-This service is a horizontally scalable message consuming service which consumes Agent policy output, translates it to Prometheus format (if necessary), and sends it to a Prometheus time series databases via `remote_write` protocol, based on a given Sink configuration.
+This backend translates agent metric output to Prometheus format, and sends it to a Prometheus time series databases via `remote_write` protocol, based on a given Sink configuration.
 
 Required sink specific configuration data (must exist in `config` field):
 * `remote_host`: The remote host to remote_write the prometheus metrics to
