@@ -16,7 +16,7 @@ This microservice is responsible for:
   * especially bootstrapping a new agent to receive connection information (id, channel, key)
   * interact with mainflux things service (1:1 between agent and thing, and between agent and channel), maintaining things, channels, and their connection
 * Agent Backend capabilities management
-  * GET `/agents/backend` endpoint for getting a list of agent backends (initially just `pktvisor`)
+  * GET `/agents/backends` endpoint for getting a list of agent backends (initially just `pktvisor`)
 
 ```json
 [
