@@ -48,7 +48,7 @@ This microservice is responsible for:
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
 | `agent_group_id` | `agent_group_id` | X |  | UUIDv4 agent group ID. cannot be updated once created. |
 | `agent_policy_id` | `agent_policy_id` | X |  | UUIDv4 agent policy ID. cannot be updated once created. |
-| `sink_id` | `sink_id` | X |  | array of UUIDv4 sink ID |
+| `sink_ids` | `sink_ids` | X |  | array of UUIDv4 sink ID |
 | `valid` | `valid` | X | X | Boolean field indicating whether the dataset is valid (based on the validity of its components) |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
