@@ -118,7 +118,7 @@ These RPCs are sent from Core to Agent and happen when control plane actions occ
 | x | NotifyGroupDatasetRemoval | x | x |
 | x | NotifyGroupPolicyUpdate | x | x |
 
-These RPCs or sent from Core to Agent and happen when an Agent comes online (or is reset)
+These RPCs are sent from Core to Agent and happen when an Agent bootstraps (i.e. comes online or is reset)
 | Agent Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
 | Bootstrap | NotifyAgentGroupMemberships | Agent Channel | Agent subscribes to all groups listed in RPC |
