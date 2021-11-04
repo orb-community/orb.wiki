@@ -112,14 +112,14 @@ The agents and control plane can never assume to know the exact state of each ot
 ***
 
 These RPCs are sent from Core to Agent and happen when control plane actions occur.
-| Control Plane Action | RPC | Sent To | Agent Action |
+| Control Plane Action | RPC | Service | Sent To | Agent Action |
 | --- | --- | --- | --- |
-| Agent Group created  | NotifyAgentNewGroupMembership | Agent Channel (for each agent in group) | Agent subscribes to group channel specified in RPC |
-| Agent Group removed | NotifyGroupRemoval | Group Channel | Agent unsubscribes from the group channel specified in RPC |
-| Dataset created | NotifyGroupNewDataset | Group Channel | Agent associates Dataset with Policies it is managing, attempts to apply Policy to backend if it is not already managing it from a different Dataset |
-| Dataset removed | NotifyGroupDatasetRemoval | Group Channel | Agent disassociates Dataset from Policies it is managing. If there are no more Datasets associated with a Policy, the Policy is removed |
-| Policy updated | NotifyGroupPolicyUpdate | Group Channel | Agent applies new version of Policy to backend |
-| Policy removed | NotifyGroupPolicyRemoval | Group Channel | Agent removes Policy from backend, disassociates all Datasets from it |
+| Agent Group created  | x | NotifyAgentNewGroupMembership | Agent Channel (for each agent in group) | Agent subscribes to group channel specified in RPC |
+| Agent Group removed | x | NotifyGroupRemoval | Group Channel | Agent unsubscribes from the group channel specified in RPC |
+| Dataset created | x | NotifyGroupNewDataset | Group Channel | Agent associates Dataset with Policies it is managing, attempts to apply Policy to backend if it is not already managing it from a different Dataset |
+| Dataset removed | x | NotifyGroupDatasetRemoval | Group Channel | Agent disassociates Dataset from Policies it is managing. If there are no more Datasets associated with a Policy, the Policy is removed |
+| Policy updated | x | NotifyGroupPolicyUpdate | Group Channel | Agent applies new version of Policy to backend |
+| Policy removed | x | NotifyGroupPolicyRemoval | Group Channel | Agent removes Policy from backend, disassociates all Datasets from it |
 
 
 ***
