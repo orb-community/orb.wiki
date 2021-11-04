@@ -126,8 +126,8 @@ These RPCs are sent from Core to Agent and happen when control plane actions occ
 
 
 These RPCs are sent from Core to Agent and happen when an Agent bootstraps (i.e. comes online or is reset)
-| Agent Action | RPC | Sent To | Agent Action |
-| --- | --- | --- | --- |
-| Bootstrap | NotifyAgentGroupMemberships | Agent Channel | Agent subscribes to all groups listed in RPC |
-| Bootstrap | NotifyAgentAllDatasets | Agent Channel | Agent applies all Policies and associates all Datasets listed in RPC |
+| Agent Action | RPC | Service | Sent To | Agent Action |
+| --- | --- | --- | --- | --- |
+| Bootstrap | GroupMembershipRPCPayload | NotifyAgentGroupMemberships | Agent Channel | Agent subscribes to all groups listed in RPC |
+| Bootstrap | AgentPolicyRPCPayload | NotifyAgentAllDatasets | Agent Channel | Agent applies all Policies and associates all Datasets listed in RPC |
 
