@@ -109,6 +109,8 @@ This microservice is responsible for:
 These actions are provided by the [fleet AgentCommsService](https://github.com/ns1labs/orb/blob/develop/fleet/comms.go).
 The agents and control plane can never assume to know the exact state of each other - messages may have been dropped or received out of order, or race conditions may have occurred. Therefore both systems must carefully handle all RPC calls making no assumptions about the state of the sender, except that which is contained within the call itself.
 
+***
+
 These RPCs are sent from Core to Agent and happen when control plane actions occur.
 | Control Plane Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
@@ -118,6 +120,10 @@ These RPCs are sent from Core to Agent and happen when control plane actions occ
 | Dataset removed | NotifyGroupDatasetRemoval | Group Channel | Agent disassociates Dataset from Policies it is managing. If there are no more Datasets associated with a Policy, the Policy is removed |
 | Policy updated | NotifyGroupPolicyUpdate | Group Channel | Agent applies new version of Policy to backend |
 | Policy removed | NotifyGroupPolicyRemoval | Group Channel | Agent removes Policy from backend, disassociates all Datasets from it |
+
+
+***
+
 
 These RPCs are sent from Core to Agent and happen when an Agent bootstraps (i.e. comes online or is reset)
 | Agent Action | RPC | Sent To | Agent Action |
