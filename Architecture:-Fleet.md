@@ -111,7 +111,6 @@ These actions are provided by the [fleet AgentCommsService](https://github.com/n
 | Control Plane Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
 | Agent Group created  | NotifyAgentNewGroupMembership | Agent Channel (for each agent in group) | Agent subscribes to group channel specified in RPC |
-| x | NotifyAgentGroupMemberships | x | x |
 | x | NotifyAgentAllDatasets | x | x |
 | x | NotifyGroupNewDataset | x | x |
 | x | NotifyGroupRemoval | x | x |
@@ -119,5 +118,8 @@ These actions are provided by the [fleet AgentCommsService](https://github.com/n
 | x | NotifyGroupDatasetRemoval | x | x |
 | x | NotifyGroupPolicyUpdate | x | x |
 
+| Agent Action | RPC | Sent To | Agent Action |
+| --- | --- | --- | --- |
+| Bootstrap | NotifyAgentGroupMemberships | Agent Channel | Agent subscribes to all groups listed in RPC |
 
 
