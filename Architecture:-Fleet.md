@@ -110,6 +110,6 @@ These actions are provided by the [fleet AgentCommsService](https://github.com/n
 
 | Control Plane Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
-| Agent Group created  | NotifyAgentNewGroupMembership | All agents in group via agent channels | Agent subscribes to group channel specified in RPC |
+| Agent Group created  | NotifyAgentNewGroupMembership | Agent Channel (for each agent in group) | Agent subscribes to group channel specified in RPC |
 
 
