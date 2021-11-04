@@ -113,7 +113,7 @@ The agents and control plane can never assume to know the exact state of each ot
 
 These RPCs are sent from Core to Agent and happen when control plane actions occur.
 | Control Plane Action | RPC | Service | Sent To | Agent Action |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Agent Group created  | x | NotifyAgentNewGroupMembership | Agent Channel (for each agent in group) | Agent subscribes to group channel specified in RPC |
 | Agent Group removed | x | NotifyGroupRemoval | Group Channel | Agent unsubscribes from the group channel specified in RPC |
 | Dataset created | x | NotifyGroupNewDataset | Group Channel | Agent associates Dataset with Policies it is managing, attempts to apply Policy to backend if it is not already managing it from a different Dataset |
