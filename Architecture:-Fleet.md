@@ -108,6 +108,7 @@ This microservice is responsible for:
 ## Core to Agent communication paths for synchronized state
 These actions are provided by the [fleet AgentCommsService](https://github.com/ns1labs/orb/blob/develop/fleet/comms.go).
 
+These RPCs are sent from Core to Agent and happen when control plane actions occur.
 | Control Plane Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
 | Agent Group created  | NotifyAgentNewGroupMembership | Agent Channel (for each agent in group) | Agent subscribes to group channel specified in RPC |
@@ -117,8 +118,9 @@ These actions are provided by the [fleet AgentCommsService](https://github.com/n
 | x | NotifyGroupDatasetRemoval | x | x |
 | x | NotifyGroupPolicyUpdate | x | x |
 
+These RPCs or sent from Core to Agent and happen when an Agent comes online (or is reset)
 | Agent Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
 | Bootstrap | NotifyAgentGroupMemberships | Agent Channel | Agent subscribes to all groups listed in RPC |
-| Bootstrap | NotifyAgentAllDatasets | Agent Channel | Agent applies all policies and tracks all datasets listed in RPC |
+| Bootstrap | NotifyAgentAllDatasets | Agent Channel | Agent applies all policies and associates all datasets listed in RPC |
 
