@@ -106,7 +106,7 @@ This microservice is responsible for:
 ```
 
 ## Agent communication paths for synchronized state
-These actions are provided by the [fleet AgentCommsService](fleet/comms.go)
+These actions are provided by the [fleet AgentCommsService](https://github.com/ns1labs/orb/blob/develop/fleet/comms.go)
 
 | Action | Description |
 | --- | --- |
