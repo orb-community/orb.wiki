@@ -107,6 +107,7 @@ This microservice is responsible for:
 
 ## Core to Agent communication paths for synchronized state
 These actions are provided by the [fleet AgentCommsService](https://github.com/ns1labs/orb/blob/develop/fleet/comms.go).
+The agents and control plane can never assume to know the exact state of each other - messages may have been dropped or received out of order, or race conditions may have occurred. Therefore both systems must carefully handle all RPC calls making no assumptions about the state of the sender, except that which is contained within the call itself.
 
 These RPCs are sent from Core to Agent and happen when control plane actions occur.
 | Control Plane Action | RPC | Sent To | Agent Action |
