@@ -112,8 +112,8 @@ These RPCs are sent from Core to Agent and happen when control plane actions occ
 | Control Plane Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
 | Agent Group created  | NotifyAgentNewGroupMembership | Agent Channel (for each agent in group) | Agent subscribes to group channel specified in RPC |
-| x | NotifyGroupNewDataset | x | x |
-| x | NotifyGroupRemoval | x | x |
+| Dataset created | NotifyGroupNewDataset | Group Channel | Agent applies Policy and associates Dataset listed in RPC |
+| Agent Group removed | NotifyGroupRemoval | Group Channel | Agent unsubscribes from the Group in RPC |
 | x | NotifyGroupPolicyRemoval | x | x |
 | x | NotifyGroupDatasetRemoval | x | x |
 | x | NotifyGroupPolicyUpdate | x | x |
@@ -122,5 +122,5 @@ These RPCs are sent from Core to Agent and happen when an Agent bootstraps (i.e.
 | Agent Action | RPC | Sent To | Agent Action |
 | --- | --- | --- | --- |
 | Bootstrap | NotifyAgentGroupMemberships | Agent Channel | Agent subscribes to all groups listed in RPC |
-| Bootstrap | NotifyAgentAllDatasets | Agent Channel | Agent applies all policies and associates all datasets listed in RPC |
+| Bootstrap | NotifyAgentAllDatasets | Agent Channel | Agent applies all Policies and associates all Datasets listed in RPC |
 
