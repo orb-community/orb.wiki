@@ -104,3 +104,12 @@ This microservice is responsible for:
                 }
             },
 ```
+
+## Agent communication paths for synchronized state
+These actions are provided by the [fleet AgentCommsService](fleet/comms.go)
+
+| Action | Description |
+| --- | --- |
+| Agent Group created  |  |
+| Agent Group edited |  |
+
