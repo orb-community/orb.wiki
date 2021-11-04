@@ -108,8 +108,8 @@ This microservice is responsible for:
 ## Agent communication paths for synchronized state
 These actions are provided by the [fleet AgentCommsService](https://github.com/ns1labs/orb/blob/develop/fleet/comms.go)
 
-| Action | Description |
-| --- | --- |
-| Agent Group created  |  |
-| Agent Group edited |  |
+| Control Plane Action | RPC | Sent To | Agent Action |
+| --- | --- | --- | --- |
+| Agent Group created  | NotifyAgentNewGroupMembership | All agents in group via agent channels | Agent subscribes to group channel specified in RPC |
+
 
