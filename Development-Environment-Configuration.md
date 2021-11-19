@@ -246,3 +246,32 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
     docker-compose --version
     docker-compose version 1.29.2, build 1110ad01
     ```
+## gRPC CLI Tool
+We recommend the grpclient to consume the gRPC server as a client. 
+grpcurl is a command-line tool that lets you interact with gRPC servers. It's basically curl for gRPC servers.
+
+The main purpose for this tool is to invoke RPC methods on a gRPC server from the command-line. gRPC servers use a binary encoding on the wire (protocol buffers, or "protobufs" for short). So they are basically impossible to interact with using regular curl (and older versions of curl that do not support HTTP/2 are of course non-starters). This program accepts messages using JSON encoding, which is much more friendly for both humans and scripts.
+
+1. Install grpcurl
+To install grpcurl, use the command below:
+```
+go get github.com/fullstorydev/grpcurl/cmd/grpcurl@latest
+go install github.com/fullstorydev/grpcurl/cmd/grpcurl
+```
+
+2. Usage
+To use the grpcurl, it's quite simple, like a curl, you just need to point to the url, port server and function that you want to call.
+e.g.
+```
+grpcurl -plaintext -d '{"policyID": "44363f4f-9d5e-4d6a-9a2c-74ed781ee368", "ownerID":"dea2aefd-0480-43da-aa41-bd6b2a11907"}' localhost:8282 policies.PolicyService/RetrieveDatasetsByPolicyID
+```
+
+> Note: If you face any problem related to TLS, just add the `-plaintext` arg to your command.
+
+In case you don't know the specific function that you would like to use, you can list the availiable functions with the command below:
+```
+grpcurl -plaintext localhost:8282 list policies.PolicyService
+```
+> For more infos, you can access the repo on the [grpcurl github page](https://github.com/fullstorydev/grpcurl)
+ 
+
