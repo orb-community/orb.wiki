@@ -42,3 +42,5 @@ of lists can be *postfixed* with `_$d` index number. -->
 </mat-chip-list>
 
 ```
+
+Mozilla [Reference for data-* tags](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes)
