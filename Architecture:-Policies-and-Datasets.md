@@ -34,6 +34,7 @@ This microservice is responsible for:
 | `name` | `name` | X |  | A [name label](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#name-labels) field |
 | `description` | `description` | X |  | Description |
 | `backend` | `backend` | X | | Agent backend this policy is for (e.g. `pktvisor`). Cannot change after creation. |
+| `backend_version` | `backend_version` | X | | Version of the Agent Backend this policy schema is valid for, e.g. "1.0" |
 | `version` | `version` | X | X | A monotonically increasing counter starting at 0 on creation and increasing with each policy update |
 | `policy` | `policy` | X |  | JSON: Agent backend specific policy data |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
