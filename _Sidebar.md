@@ -28,5 +28,4 @@
 
 ## Tests
 
-* [Test Strategy](https://github.com/ns1labs/orb/wiki/Test-Strategy)
 * [Test Scenarios](https://github.com/ns1labs/orb/blob/develop/python-test/docs/index.md)
