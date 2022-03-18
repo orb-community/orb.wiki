@@ -38,7 +38,7 @@ This microservice is responsible for:
 | `version` | `version` | X | X | A monotonically increasing counter starting at 0 on creation and increasing with each policy update |
 | `policy` | `policy` | X |  | JSON: Agent backend specific policy data. This is the canonical format, possibly converted to from policy_data |
 | `policy_data` | `policy_data` | X |  | Optional Agent backend specific policy data in some non-JSON format (e.g. YAML or INI) |
-| `format` | `format` | X |  | Optional format specifier for the data specified in "policy_data" field (e.g. "yaml") |
+| `format` | `format` | X |  | Format specifier for the data specified in "policy_data" field (e.g. "yaml"). Required if policy_data is not empty. |
 | `tags` | `tags` | X |  | [Orb tags](https://github.com/ns1labs/orb/wiki/Architecture:-Common-Patterns#orb-tags) field: defined through the API or UI |
 | `ts_created` | `ts_created` | X | X | A timestamp of creation |
 
