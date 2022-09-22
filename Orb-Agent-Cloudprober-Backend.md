@@ -1,6 +1,8 @@
 # Overview
 
-Add a new `orb-agent` backend for [Cloudprober](https://cloudprober.org/) to support (at least) ping functionality.
+Create new functionality in Orb that can provide [smokeping](https://oss.oetiker.ch/smokeping/) like functionality across an Orb agent fleet.
+
+Target a new `orb-agent` backend for [Cloudprober](https://cloudprober.org/) to support (at least) ping functionality.
 
 # Goals
 
@@ -10,3 +12,4 @@ Add a new `orb-agent` backend for [Cloudprober](https://cloudprober.org/) to sup
 * First integration with NetBox as source of truth which can drive external monitoring/visibility
 
 
+<img width="556" alt="Screen Shot 2022-09-22 at 9 59 27 AM" src="https://user-images.githubusercontent.com/195691/191767645-ba110c1b-1177-4efe-a783-6d5b78a558c1.png">
