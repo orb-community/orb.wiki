@@ -20,4 +20,17 @@ Target a new `orb-agent` backend for [Cloudprober](https://cloudprober.org/) to 
 
 * Use stg.orb.live Orb environment, use permanent REST API token from Netbox
 
+# Sample Policy
+
+```
+probe {
+  name: "google_homepage"
+  type: HTTP
+  targets {
+    host_names: "www.google.com"
+  }
+  interval_msec: 5000  # 5s
+  timeout_msec: 1000   # 1s
+}
+```
 
