@@ -16,5 +16,8 @@ Target a new `orb-agent` backend for [Cloudprober](https://cloudprober.org/) to 
   * priority 2: Netbox has link to Grafana dashboard. Bonus: Netbox queries TSDB for results to provide natively in UI somehow
   * priority 3: Netbox has some sense of modeling or associating orb-agents to Netbox devices
 
+# Implementation
+
+* Use stg.orb.live Orb environment, use permanent REST API token from Netbox
 
 
