@@ -12,7 +12,7 @@ Target a new `orb-agent` backend for [Cloudprober](https://cloudprober.org/) to 
 * Add first "active" probe backend to Orb system (as opposed to "passive" tapping into data streams)
 * Use Orb OpenTelemetry pipeline to ingest and sink cloudprober metrics, collecting ping latency histograms from all agents, visualize in TSDB/Grafana
 * First integration (Orb plugin) with NetBox as source of truth which can drive external monitoring/visibility
-  * priority 1: Netbox plugin to create policies from existing objects: ninja2 templates to inject info to JSON for ping policy. Sync over to Orb REST API.
+  * priority 1: Netbox plugin to create policies from existing objects: jinja2 templates to inject info to JSON for ping policy. Sync over to Orb REST API.
   * priority 2: Netbox has link to Grafana dashboard. Bonus: Netbox queries TSDB for results to provide natively in UI somehow
   * priority 3: Netbox has some sense of modeling or associating orb-agents to Netbox devices
 
