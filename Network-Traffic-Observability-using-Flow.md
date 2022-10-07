@@ -6,10 +6,7 @@ Flow data can be overwhelming, so a "discovery" mechanism would be helpful to ge
 
 Metrics (aggregated by device):
 * `flow_records_total` - how much flow data is being received?
-* `flow_top_in_interfaces_bytes` - what are the most active interfaces for this device?
-* `flow_top_in_interfaces_packets`  
-* `flow_top_out_interfaces_bytes`  
-* `flow_top_out_interfaces_packets`
+* `flow_top_(in|out)_interfaces_(bytes|packets)` - what are the most active interfaces for this device?
 
 Metric Labels:
 * IP address of the device
@@ -28,9 +25,10 @@ handlers:
       type: flow
       metric_groups:
         enable:
+          - byBytes
           - interfaces
         disable:
-          - all
+          - byPackets
 ```
 
 ### Interface Metrics
@@ -66,6 +64,7 @@ handlers:
   modules:
     flow_192.168.2.1:
       config:
+        max_interfaces_per_device: 5 #default is 16
         enrichment: true #default is true
         mute_dynamic_ports: true #default is true
       filter:
@@ -79,3 +78,24 @@ handlers:
           - top_ip_ports
           - top_geo
 ```
+**Metric Groups**
+* ByPackets
+  * `_packets` metrics should be returned
+* ByBytes
+  * `_bytes` metrics should be returned
+* Counters
+  * `flow_records_filtered`
+  * `flow_records_total`
+  * `flow_(in|out)_(bytes|packets)`
+  * `flow_(in|out)_tcp_(bytes|packets)`
+  * `flow_(in|out)_udp_(bytes|packets)`
+  * `flow_(in|out)_other_l4_(bytes|packets)`
+  * `flow_(in|out)_ipv4_(bytes|packets)`
+  * `flow_(in|out)_ipv6_(bytes|packets)`
+* 	TopPorts,
+* 	TopIPs,
+* 	TopIP_Ports,
+* 	TopGeo,
+* 	Cardinality,
+* 	TopConversations,
+* 	TopInterfaces
