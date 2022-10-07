@@ -29,6 +29,7 @@
 ## Product Feature Notes
 
 * [Network Traffic Observability using Flow](https://github.com/ns1labs/orb/wiki/Network-Traffic-Observability-using-Flow)
+* [Active Network Testing](https://github.com/ns1labs/orb/wiki/Active-Network-Testing)
 
 ## Tests
 
