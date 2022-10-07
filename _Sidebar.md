@@ -26,7 +26,7 @@
 * [Orb UI setup and development](https://github.com/ns1labs/orb/blob/develop/ui/README.md)
 * [Repo Layout](https://github.com/ns1labs/orb/wiki/Repo-Layout)
 
-## Product Feature Ideas
+## Product Feature Notes
 
 * [Network Traffic Observability using Flow](https://github.com/ns1labs/orb/wiki/Flow)
 
