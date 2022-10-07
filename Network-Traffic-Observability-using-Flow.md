@@ -109,3 +109,27 @@ handlers:
 * TopInterfaces
   * `flow_top_(in|out)_interface_(bytes|packets)`
 
+## Dynamic Flow Policies
+
+Compact Proposal
+```yaml
+filter: 
+  device_interfaces: 
+    192.168.2.1: [all]
+    192.168.2.2: [6,7,8]
+```
+Verbose Proposal
+```yaml
+filter: 
+  devices: 
+    router01: 
+      interfaces: all
+      ip: 192.168.2.1
+    switch02: 
+      interfaces:
+        - eth0/0/0: 
+          ifIndex: 6
+        - se2/1:
+          ifIndex: 544
+      ip: 192.168.2.2
+```
