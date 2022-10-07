@@ -153,3 +153,5 @@ filter:
       ip: 192.168.2.2
       label: "Branch X Switch"
 ```
+
+![](https://github.com/ns1labs/orb/blob/develop/docs/images/flow_interface_metrics.png)
