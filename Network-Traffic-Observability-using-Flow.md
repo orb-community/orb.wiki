@@ -110,6 +110,19 @@ handlers:
   * `flow_top_(in|out)_interface_(bytes|packets)`
 
 ## Dynamic Flow Policies
+The flow collection should be configurable to collect and calculate metrics for specific devices and interfaces observed in the flow datagrams. Ideally, this filter could be specified within a single policy handler, avoiding the need to manually create multiple hander configurations for each device or each device|interface. The ability to specify wildcards ("all" or "*") would be beneficial, but cardinality should be controllable using configurable limits:
+- `max_devices_per_handler: 16 #default is 10`
+- `max_interfaces_per_device: 10 #default is 5`
+
+Compact Proposal (using wildcards):
+```yaml
+config:
+  max_devices_per_handler: 16
+  max_interfaces_per_device: 10 
+filter: 
+  device_interfaces: 
+    all: [all]
+```
 
 Compact Proposal:
 ```yaml
