@@ -1,1 +1,5 @@
-## Data Model
+## Small Data Approach to Flow
+Rather than attempt to collect all the Flow data for future processing, we are aiming for a _small data_ Flow approach where flow data is broken down into interface level (i.e. metrics are from a specific interface's perspective).
+
+### Discovery Metrics
+Flow data can be overwhelming, so a "discovery" mechanism would be helpful to get a digest of the data (devices, interfaces) without needing to provide detailed metrics. This could be used to observe what devices and interfaces are being referenced in the flow datagrams being received. This information could then be used to craft policy/handler/filter configurations, whether manually or automatically.
