@@ -111,25 +111,32 @@ handlers:
 
 ## Dynamic Flow Policies
 
-Compact Proposal
+Compact Proposal:
 ```yaml
 filter: 
   device_interfaces: 
     192.168.2.1: [all]
     192.168.2.2: [6,7,8]
 ```
-Verbose Proposal
+Verbose Proposal:
 ```yaml
 filter: 
   devices: 
     router01: 
       interfaces: all
       ip: 192.168.2.1
+      label: "Branch X Router"
     switch02: 
       interfaces:
-        - eth0/0/0: 
+        - ge0/0: 
           ifIndex: 6
-        - se2/1:
-          ifIndex: 544
+          label: "Service Provider Link"
+        - ge0/1:
+          ifIndex: 7
+          label: "Uplink to Campus"
+        - ge1/0:
+          ifIndex: 8
+          label: "Connection to firewall"
       ip: 192.168.2.2
+      label: "Branch X Switch"
 ```
