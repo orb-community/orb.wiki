@@ -1,5 +1,5 @@
 ## NETPROBE Handler
-The idea of a `netprobe` handler follows the learnings of the September 2022 Hackathon, where [Cloudprober](https://cloudprober.org/) was successfully implemented as a new back-end to the Orb agent .
+The idea of a `netprobe` handler follows the learnings of the September 2022 Hackathon, where [Cloudprober](https://cloudprober.org/) was successfully implemented as a new back-end to the Orb agent. Though functional, the cloudprober approach had a few shortcomings, most notably in the metrics it provided. An alternate approach using pktvisor is the intent behing the `netprobe` handler.
 
 #### Proposed Policy Format
 Here are a few concepts to keep in mind in reviewing this:
