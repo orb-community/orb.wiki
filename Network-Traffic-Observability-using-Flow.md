@@ -78,7 +78,7 @@ handlers:
           - top_ip_ports
           - top_geo
 ```
-**Metric Groups**
+**Metrics and Metric Groups**
 * ByPackets
   * `_packets` metrics should be returned
 * ByBytes
@@ -92,10 +92,19 @@ handlers:
   * `flow_(in|out)_other_l4_(bytes|packets)`
   * `flow_(in|out)_ipv4_(bytes|packets)`
   * `flow_(in|out)_ipv6_(bytes|packets)`
-* 	TopPorts,
-* 	TopIPs,
-* 	TopIP_Ports,
-* 	TopGeo,
-* 	Cardinality,
-* 	TopConversations,
-* 	TopInterfaces
+* TopPorts
+  * `flow_top_(in|out)_(dst|src)_port_(bytes|packets)`
+* TopIPs
+  * `flow_top_(in|out)_(dst|src)_ip_(bytes|packets)`
+* TopIP_Ports
+  * `flow_top_(in|out)_(dst|src)_ip_port_(bytes|packets)`
+* TopGeo
+  * `flow_top_(in|out)_asn_(bytes|packets)`
+  * `flow_top_(in|out)_geo_loc_(bytes|packets)`
+* Cardinality
+  * `flow_top_(in|out)_cardinality_(dst|src)_(ip|port)`
+* TopConversations
+  * `flow_cardinality_conversations`
+  * `flow_top_conversations_(bytes|packets)`
+* TopInterfaces
+  * `flow_top_(in|out)_interface_(bytes|packets)`
