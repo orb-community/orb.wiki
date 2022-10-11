@@ -1,7 +1,24 @@
 ## NETPROBE Handler
+**DOCUMENT STATUS**: DRAFT
+
 The idea of a `netprobe` handler follows the learnings of the September 2022 Hackathon, where [Cloudprober](https://cloudprober.org/) was successfully implemented as a new back-end to the Orb agent. Though functional, the cloudprober approach had a few shortcomings, most notably in the metrics it provided. An alternate approach using pktvisor is the intent behing the `netprobe` handler.
 
-#### Proposed Policy Format
+### Supported Test Types
+The `netprobe` handler should support multiple test types and should be extensible to add additional test types in the future. For an initial release, supporting the PING (ICMP Echo) test type should be sufficient.
+
+The following test types should be considered for future development:
+- PING with Jitter measurements
+- TCP Connect
+- HTTP/HTTPS
+- UDP Echo
+
+### Supported Metrics
+The following set of metrics should be supported across all test types:
+Metric | Type | Unit of Measure | Metric Group| Description
+:------|:-----|:----------------|:------------|:-----------
+test_count|counter|integer|Counters| A count of the number of times a test was run in the reporting interval
+
+### Proposed Policy Format
 Here are a few concepts to keep in mind in reviewing this:
 -  the `netprobe` _tap_ provides the basic facilities to run network tests, but should only include host specific configuration settings and default configuration overrides
 - the `netprobe` _input_ is where the network tests are defined and configured, as well as any default configuration overrides
