@@ -16,7 +16,12 @@ The following test types should be considered for future development:
 The following set of metrics should be supported across all test types:
 Metric | Type | Unit of Measure | Metric Group| Description
 :------|:-----|:----------------|:------------|:-----------
-test_count|counter|integer|Counters| A count of the number of times a test was run in the reporting interval
+test_attempts|counter|integer|Counters| Number of times a test was run in the reporting interval
+test_successes|counter|integer|Counters| Number of successful tests in the reporting interval
+test_total_time|counter|time (in microseconds?)|Counters| Cumulative elapsed time for all successful tests in the reporting interval
+test_response_max|gauge|time (in microseconds?)|Counters| Maximum response time measured in the reporting interval
+test_response_min|gauge|time (in microseconds?)|Counters| Minimum response time measured in the reporting interval
+test_response_quantiles|quantiles|time (in microseconds?)|Quantiles| Quantiles of test response times (P50/90/95/99)
 
 ### Proposed Policy Format
 Here are a few concepts to keep in mind in reviewing this:
