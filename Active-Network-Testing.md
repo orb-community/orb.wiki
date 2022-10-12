@@ -18,10 +18,9 @@ Metric | Type | Unit of Measure | Metric Group| Description
 :------|:-----|:----------------|:------------|:-----------
 attempts|counter|integer|Counters| Number of times a test was run in the reporting interval
 successes|counter|integer|Counters| Number of successful tests in the reporting interval
-total_time|counter|time (in microseconds?)|Counters| Cumulative elapsed time for all successful tests in the reporting interval
-response_max|gauge|time (in microseconds?)|Counters| Maximum response time measured in the reporting interval
-response_min|gauge|time (in microseconds?)|Counters| Minimum response time measured in the reporting interval
-response_quantiles|quantiles|time (in microseconds?)|Quantiles| Quantiles of test response times (P50/90/95/99)
+response_max|gauge|time (µsecs)|Counters| Maximum response time measured in the reporting interval
+response_min|gauge|time (µsecs)|Counters| Minimum response time measured in the reporting interval
+response_quantiles|quantiles|time (µsecs)|Quantiles| Quantiles of test response times (P50/90/95/99)
 
 ### Proposed Policy Format
 Here are a few concepts to keep in mind in reviewing this:
@@ -78,8 +77,6 @@ visor:
         modules:
           default_ping:
             type: netprobe
-            config:
-              latency_units: msec
             metric_groups:
               enable:
                 - quantiles
