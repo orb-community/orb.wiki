@@ -14,7 +14,6 @@ The following enhancements should be considered candidates for DNSv2:
 ## Metrics Structure
 
 - All metrics should be based on transactions
-- What DNSv1 metrics would we want to keep?
 
 Transaction data that needs to be cached from the query:
 - QNAME
