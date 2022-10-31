@@ -5,10 +5,9 @@ The objective of the DNSv2 effort is to provide a number of significant enhancem
 The following enhancements should be considered candidates for DNSv2:
 - Normalize *units of measure* across similar metrics (packets versus queries versus responses)
 - Consistency of interpretation of metrics when filters are applied
-- Support for DNS transactions, including
-  - when filters are applied, such as RCODEs
+- Extend support for DNS transactions, including
+  - support when filters are applied (such as RCODEs)
   - explicit inbound versus outbound transaction metrics
 - Support for new filters, such as
   - ANSWER payload content of responses 
-- Support for OpenMetrics style [histograms](https://github.com/OpenObservability/OpenMetrics/blob/main/specification/OpenMetrics.md#histogram)
-- Support for OpenMetrics exponential histograms
+- Support for Prometheus/OpenMetrics style [histograms](https://github.com/OpenObservability/OpenMetrics/blob/main/specification/OpenMetrics.md#histogram)
