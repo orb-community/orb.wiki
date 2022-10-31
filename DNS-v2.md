@@ -27,6 +27,7 @@ Metric naming structure:
   - in
     - total
     - filtered
+    - dnssec-signed
     - cardinality
       - qname
     - rate (qps) [quantile or histogram?]
