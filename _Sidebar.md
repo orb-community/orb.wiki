@@ -30,6 +30,7 @@
 
 * [Network Traffic Observability using Flow](https://github.com/ns1labs/orb/wiki/Network-Traffic-Observability-using-Flow)
 * [Active Network Testing](https://github.com/ns1labs/orb/wiki/Active-Network-Testing)
+* [DNSv2](https://github.com/ns1labs/orb/wiki/DNS-v2)
 
 ## Tests
 
