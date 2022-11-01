@@ -23,34 +23,47 @@ Transaction data that needs to be cached from the query:
 - Destination IPv4/v6
 
 Metric naming structure:
-- dns
-  - in
-    - total
-    - filtered
-    - dnssec-signed
-    - rcodes: noerror, nxdomain, refused, srvfail, nodata
-    - cardinality
-      - qname
-    - rate (qps) [quantile or histogram?]
-    - top
-      - qnames for each rcode: noerror, nxdomain, refused, srvfail, nodata
-      - asn/geo
-      - qname2/3
-      - qtype
-      - slow
-    - IPv4/v6
-    - UDP/TCP
-    - xact_time [histogram or quantile or both?]
-    - timed_out
-      - total
-      - top
-        - qname
-        - asn/geo
-        - source IPv4/v6
-        - destination IPv4/v6
-      - UDP/TCP
-      - IPv4/v6
-  - out
-    - ...
-  - unknown
-    - ...
+
+| Metric Name     	   		|  Type 	| Unit of Measure  	|  Metric Groups 	|
+|---	   	      			|---	   	|---	   	   	|---	   	   	|
+|`dns_events`   	   		| gauge   	| packets      		| Counters  	   	|
+|`dns_filtered`   	   		| gauge   	| packets      		| Counters  	   	|
+|`dns_deep_sampled`      		| gauge   	| packets      		| Counters  	   	|
+|`dns_<dir>_transactions`    		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_ipv4`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_ipv6`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_tcp`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_udp`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_dnssec`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_noerror`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_nxdomain`      		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_srvfail`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_refused`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_nodata`   	   		| gauge   	| transactions     	| Counters  	   	|
+|`dns_<dir>_cardinality_qname` 		| gauge   	| number     		| Cardinality  	   	|
+|`dns_<dir>_xact_rate`   		| quantiles   	| transactions/sec	| Quantiles  	   	|
+|`dns_<dir>_xact_time`   		| quantiles   	| microseconds		| Quantiles  	   	|
+|`dns_<dir>_top_noerror` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_nxdomain` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_srvfail` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_refused` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_nodata` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_qname2` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_qname3` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_geo` 			| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_asn` 			| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_qtype` 			| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_slow_xact` 		| top   	| transactions		| TopQnames  		|
+|`dns_<dir>_top_udp_ports` 		| top   	| transactions		| TopPorts  		|
+|`dns_<dir>_timeout_queries`   		| gauge   	| queries		| Counters  	   	|
+|`dns_<dir>_timeout_udp`   		| gauge   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_tcp`   		| gauge   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_ipv4`   		| gauge   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_ipv6`   		| gauge   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_top_qnames` 	| top   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_top_asn`		| top   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_top_geo`		| top   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_top_src_ipv4`   	| top   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_top_src_ipv6`   	| top   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_top_dst_ipv4`	| top   	| queries		| TimeoutDetails  	|
+|`dns_<dir>_timeout_top_dst_ipv6` 	| top   	| queries		| TimeoutDetails  	|
