@@ -36,6 +36,7 @@ Metric naming structure:
 |`dns_<dir>_tcp_xacts`   	   		| gauge   	| transactions     	| Counters, In/Out/UndefinedDirection|
 |`dns_<dir>_udp_xacts`   	   		| gauge   	| transactions     	| Counters, In/Out/UndefinedDirection|
 |`dns_<dir>_dnssec_xacts`   	   		| gauge   	| transactions     	| Counters, In/Out/UndefinedDirection|
+|`dns_<dir>_ecs_xacts`   	   		| gauge   	| transactions     	| Counters, In/Out/UndefinedDirection|
 |`dns_<dir>_noerror_xacts`   	   		| gauge   	| transactions     	| Counters, In/Out/UndefinedDirection|
 |`dns_<dir>_nxdomain_xacts`      		| gauge   	| transactions     	| Counters, In/Out/UndefinedDirection|
 |`dns_<dir>_srvfail_xacts`   	   		| gauge   	| transactions     	| Counters, In/Out/UndefinedDirection|
@@ -51,11 +52,13 @@ Metric naming structure:
 |`dns_<dir>_top_nodata_xacts` 			| top   	| transactions		| TopRcodes, In/Out/UndefinedDirection|
 |`dns_<dir>_top_qname2_xacts` 			| top   	| transactions		| TopQnames, In/Out/UndefinedDirection|
 |`dns_<dir>_top_qname3_xacts` 			| top   	| transactions		| TopQnames, In/Out/UndefinedDirection|
-|`dns_<dir>_top_geo_xacts` 			| top   	| transactions		| TopGeo, In/Out/UndefinedDirection|
-|`dns_<dir>_top_asn_xacts` 			| top   	| transactions		| TopASN, In/Out/UndefinedDirection|
+|`dns_<dir>_top_ecs_xacts` 			| top   	| transactions		| TopEcs, In/Out/UndefinedDirection|
+|`dns_<dir>_top_ecs_geo_xacts` 			| top   	| transactions		| TopGeo, In/Out/UndefinedDirection|
+|`dns_<dir>_top_ecs_asn_xacts` 			| top   	| transactions		| TopAsn, In/Out/UndefinedDirection|
 |`dns_<dir>_top_qtype_xacts` 			| top   	| transactions		| TopQtypes, In/Out/UndefinedDirection|
 |`dns_<dir>_top_slow_xacts` 			| top   	| transactions		| TopSlow, In/Out/UndefinedDirection|
 |`dns_<dir>_top_udp_port_xacts` 		| top   	| transactions		| TopPorts, In/Out/UndefinedDirection|
+|`dns_<dir>_top_response_bytes` 		| top   	| transactions		| TopSize, In/Out/UndefinedDirection|
 |`dns_<dir>_timeout_queries`   			| gauge   	| queries		| Counters, In/Out/UndefinedDirection|
 |`dns_<dir>_timeout_udp_queries`   		| gauge   	| queries		| TimeoutDetails, In/Out/UndefinedDirection|
 |`dns_<dir>_timeout_tcp_queries`   		| gauge   	| queries		| TimeoutDetails, In/Out/UndefinedDirection|
