@@ -28,11 +28,12 @@ Metric naming structure:
     - total
     - filtered
     - dnssec-signed
+    - rcodes: noerror, nxdomain, refused, srvfail, nodata
     - cardinality
       - qname
     - rate (qps) [quantile or histogram?]
     - top
-      - rcodes (noerror, nxdomain, refused, srvfail, nodata)
+      - qnames for each rcode: noerror, nxdomain, refused, srvfail, nodata
       - asn/geo
       - qname2/3
       - qtype
