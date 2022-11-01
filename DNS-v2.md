@@ -23,6 +23,7 @@ Transaction data that needs to be cached from the query:
 - Destination IPv4/v6
 
 Metric naming structure:
+(where `<dir>` is either `in`, `out` or `undef`)
 
 | Metric Name     	   			|  Type 	| Unit of Measure  	|  Metric Groups 	|
 |---	   	      				|---	   	|---	   	   	|---	   	   	|
