@@ -58,7 +58,8 @@ Metric naming structure:
 |`dns_<dir>_top_qtype_xacts` 			| top   	| transactions		| TopQtypes, In/Out/UndefinedDirection|
 |`dns_<dir>_top_slow_xacts` 			| top   	| transactions		| TopSlow, In/Out/UndefinedDirection|
 |`dns_<dir>_top_udp_port_xacts` 		| top   	| transactions		| TopPorts, In/Out/UndefinedDirection|
-|`dns_<dir>_top_response_bytes` 		| top   	| transactions		| TopSize, In/Out/UndefinedDirection|
+|`dns_<dir>_top_response_bytes` 		| top   	| bytes			| TopSize, In/Out/UndefinedDirection|
+|`dns_<dir>_response_query_ratios` 		| quantiles  	| ratio			| TopSize, In/Out/UndefinedDirection|
 |`dns_<dir>_timeout_queries`   			| gauge   	| queries		| Counters, In/Out/UndefinedDirection|
 |`dns_<dir>_timeout_udp_queries`   		| gauge   	| queries		| TimeoutDetails, In/Out/UndefinedDirection|
 |`dns_<dir>_timeout_tcp_queries`   		| gauge   	| queries		| TimeoutDetails, In/Out/UndefinedDirection|
