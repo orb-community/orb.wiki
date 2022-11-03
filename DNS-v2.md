@@ -62,7 +62,7 @@ Transaction data that needs to be cached from the query:
 |`dns_top_slow_xacts` 			| top   	| transactions		| TopSlow |`direction`, `qname`  |
 |`dns_top_udp_port_xacts` 		| top   	| transactions		| TopPorts |`direction`, `port`  |
 |`dns_top_response_bytes` 		| top   	| bytes			| TopSize |`direction`, `qname`  |
-|`dns_response_query_ratios` 		| quantiles  	| ratio			| TopSize |`direction`, `quantile`  |
+|`dns_response_query_size_ratio` 		| quantiles  	| ratio			| TopSize |`direction`, `quantile`  |
 |`dns_timeout_queries`   			| gauge   	| queries		| Counters  |`direction`  |
 |`dns_timeout_udp_queries`   		| gauge   	| queries		| TimeoutDetails |`direction`  |
 |`dns_timeout_tcp_queries`   		| gauge   	| queries		| TimeoutDetails |`direction`  |
