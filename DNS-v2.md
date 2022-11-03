@@ -26,7 +26,7 @@ Transaction data that needs to be cached from the query:
 
 **Metric naming structure**
 
-*Change:* transaction direction should be a metric label called `direction` with possible values: `in`, `out` or `unknown`)
+*Change:* transaction direction should be a metric label called `direction` with possible values: `in`, `out` or `unknown`
 
 | Metric Name     	   			|  Type 	| Unit of Measure  	|  Metric Groups 	| Labels |
 |---	   	      				|---	   	|---	   	   	|---	   	   	|---	   	   	|
