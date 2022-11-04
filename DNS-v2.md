@@ -28,6 +28,19 @@ Transaction data that needs to be cached from the query:
 
 *Change:* transaction direction should be a metric label called `direction` with possible values: `in`, `out` or `unknown`
 
+The `direction` label behavior should be configurable using the handler `filter`:
+```
+...
+  "filter": {
+    "only_xacts_directions": [ 
+      "in",
+      "out",
+      "unknown"
+    ]
+  }
+...
+```
+
 | Metric Name     	   			|  Type 	| Unit of Measure  	|  Metric Groups 	| Labels |
 |---	   	      				|---	   	|---	   	   	|---	   	   	|---	   	   	|
 |`dns_observed_packets`   	   		| gauge   	| packets      		| Counters  	   	|
