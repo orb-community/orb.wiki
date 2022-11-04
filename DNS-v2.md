@@ -32,7 +32,7 @@ The `direction` label behavior should be configurable using the handler `filter`
 ```
 ...
   "filter": {
-    "only_xacts_directions": [ 
+    "only_xact_directions": [ 
       "in",
       "out",
       "unknown"
