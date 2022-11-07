@@ -1,4 +1,4 @@
-_Last update November 4, 2022 by rboucher@ns1.com_
+_Last update November 7, 2022 by rboucher@ns1.com_
 
 ## Extending pktvisor DNS handler metrics
 
@@ -57,6 +57,10 @@ The `direction` label behavior should be configurable using the handler `filter`
 |`dns_srvfail_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_refused_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_nodata_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_authenticated_data_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_authoritative_anwer_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_dnssec_ok_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_checking_disabled_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_cardinality_qname` 			| gauge   	| number     		| Cardinality |`direction`  |
 |`dns_xact_rates`   			| quantiles   	| transactions/sec	| Quantiles |`direction`, `quantile`  |
 |`dns_xact_time_us`   			| quantiles   	| microseconds		| XactTimes |`direction`, `quantile`  |
