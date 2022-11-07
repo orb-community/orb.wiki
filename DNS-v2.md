@@ -59,7 +59,6 @@ The `direction` label behavior should be configurable using the handler `filter`
 |`dns_nodata_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_authenticated_data_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_authoritative_answer_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
-|`dns_dnssec_ok_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_checking_disabled_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_cardinality_qname` 			| gauge   	| number     		| Cardinality |`direction`  |
 |`dns_xact_rates`   			| quantiles   	| transactions/sec	| Quantiles |`direction`, `quantile`  |
@@ -87,6 +86,7 @@ The following metrics have been identified for future development. They will not
  
 | Metric Name     	   			|  Type 	| Unit of Measure  	|  Metric Groups 	| Labels |
 |---	   	      				|---	   	|---	   	   	|---	   	   	|---	   	   	|
+|`dns_dnssec_ok_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_dnssec_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_timeout_udp_queries`   		| gauge   	| queries		| TimeoutDetails |`direction`  |
 |`dns_timeout_tcp_queries`   		| gauge   	| queries		| TimeoutDetails |`direction`  |
