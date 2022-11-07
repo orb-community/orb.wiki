@@ -59,7 +59,8 @@ The `direction` label behavior should be configurable using the handler `filter`
 |`dns_nodata_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_cardinality_qname` 			| gauge   	| number     		| Cardinality |`direction`  |
 |`dns_xact_rates`   			| quantiles   	| transactions/sec	| Quantiles |`direction`, `quantile`  |
-|`dns_xact_time_us`   			| quantiles   	| microseconds		| Quantiles |`direction`, `quantile`  |
+|`dns_xact_time_us`   			| quantiles   	| microseconds		| XactTimes |`direction`, `quantile`  |
+|`dns_top_slow_xacts` 			| top   	| transactions		| XactTimes |`direction`, `qname`  |
 |`dns_top_noerror_xacts` 			| top   	| transactions		| TopRcodes |`direction`, `qname`  |
 |`dns_top_nxdomain_xacts` 		| top   	| transactions		| TopRcodes |`direction`, `qname`  |
 |`dns_top_srvfail_xacts` 			| top   	| transactions		| TopRcodes |`direction`, `qname`  |
@@ -71,7 +72,6 @@ The `direction` label behavior should be configurable using the handler `filter`
 |`dns_top_ecs_geo_xacts` 			| top   	| transactions		| TopGeo |`direction`, `geo`  |
 |`dns_top_ecs_asn_xacts` 			| top   	| transactions		| TopAsn |`direction`, `asn`  |
 |`dns_top_qtype_xacts` 			| top   	| transactions		| TopQtypes |`direction`, `qtype`  |
-|`dns_top_slow_xacts` 			| top   	| transactions		| TopSlow |`direction`, `qname`  |
 |`dns_top_udp_port_xacts` 		| top   	| transactions		| TopPorts |`direction`, `port`  |
 |`dns_top_response_bytes` 		| top   	| bytes			| TopSize |`direction`, `qname`  |
 |`dns_response_query_size_ratio` 		| quantiles  	| ratio			| TopSize |`direction`, `quantile`  |
