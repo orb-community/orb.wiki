@@ -58,7 +58,7 @@ The `direction` label behavior should be configurable using the handler `filter`
 |`dns_refused_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_nodata_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_authenticated_data_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
-|`dns_authoritative_anwer_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_authoritative_answer_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_dnssec_ok_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_checking_disabled_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 |`dns_cardinality_qname` 			| gauge   	| number     		| Cardinality |`direction`  |
