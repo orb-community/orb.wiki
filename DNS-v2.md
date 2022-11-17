@@ -81,7 +81,17 @@ The `direction` label behavior should be configurable using the handler `filter`
 |`dns_timeout_queries`   			| gauge   	| queries		| Counters  |`direction`  |
 |`dns_orphan_responses`   			| gauge   	| responses		| Counters  |`direction`  |
 
+### DNSTAP Specific Metrics
+| Metric Name     	   			|  Type 	| Unit of Measure  	|  Metric Groups 	| Labels |
+|---	   	      				|---	   	|---	   	   	|---	   	   	|---	   	   	|
+|`dns_dot_xacts`      			| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_doh_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_dnscrypt_udp_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_dnscrypt_tcp_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
+|`dns_doq_xacts`   	   		| gauge   	| transactions     	| Counters  |`direction`  |
 
+
+### Metrics for Future Consideration
 The following metrics have been identified for future development. They will not be implemented for now.
  
 | Metric Name     	   			|  Type 	| Unit of Measure  	|  Metric Groups 	| Labels |
