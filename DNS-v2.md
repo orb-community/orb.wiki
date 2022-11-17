@@ -1,4 +1,4 @@
-_Last update November 7, 2022 by rboucher@ns1.com_
+_Last update November 17, 2022 by rboucher@ns1.com_
 
 ## Extending pktvisor DNS handler metrics
 
@@ -40,6 +40,8 @@ The `direction` label behavior should be configurable using the handler `filter`
   }
 ...
 ```
+
+### General Handler Metrics
 
 | Metric Name     	   			|  Type 	| Unit of Measure  	|  Metric Groups 	| Labels |
 |---	   	      				|---	   	|---	   	   	|---	   	   	|---	   	   	|
