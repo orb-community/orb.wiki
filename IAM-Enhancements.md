@@ -36,5 +36,5 @@ _so that_ I can provide only as much access as necessary to each user (principle
     2. Operator: can CRUD any/all Orb component (except users)
     3. Administrator: can CRUD Orb users and tenant attributes
 3. A more extensive implementation could provide roles based on Orb component types and REST API verbs:
-    1. agents, agent groups, policies, datasets and sinks
+    1. agents, agent groups, policies, datasets and sinks (users?)
     2. GET, POST, PUT, DELETE
