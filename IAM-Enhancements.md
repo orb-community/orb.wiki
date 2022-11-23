@@ -5,8 +5,9 @@ This product note aims to capture and describe various desired enhancements to O
 # Table of contents
 
 1. [Support for Multiple Users](#users)
-2. [User Permissions](#rbac)
+2. [RBAC User Permissions](#rbac)
 3. [API Credentials](#api)
+4. [Single Sign On](#sso)
 
 # Support for Multiple Users<a name="users">
 
@@ -26,7 +27,7 @@ _so that_ my staff can collaborate effectively and so that I can comply with my 
     3. by allowing the creation of additional user logins within an Orb user account
 4. The _preferred_ approach is to elevate the current Orb account to essentially become a tenant, where multiple users can be defined. This is a common and intuitive model and avoids the potential entanglements of users having access to multiple other user components.
 
-# User Permissions<a name="rbac">
+# RBAC User Permissions<a name="rbac">
 
 ## User Story
 
@@ -44,6 +45,7 @@ _so that_ I can provide only as much access as necessary to each user (principle
 3. A more extensive implementation could provide roles based on Orb component types and REST API verbs:
     1. agents, agent groups, policies, datasets and sinks (users?)
     2. GET, POST, PUT, DELETE
+4. RBAC user permissions should extend and apply to API credentials as well.
 
 # API Credentials<a name="api">
 
@@ -59,3 +61,15 @@ _so that_ I can provide only as much access as necessary to automations and be a
     1. API credentials should be a unique identity, distinct for the Orb account user
     2. API credentials should be revocable
     3. API credentials should have associated permissions
+
+# Single Sign On<a name="sso">
+
+## User Story
+
+_As_ an Orb user,
+_I want_ to be able to access Orb without being prompted for my credentials,
+_so that_ I can use an existing third-party identity and access Orb seamlessly.
+
+## Discussion
+
+1. Though applicable to both Orb and Orb.live, this feature is currently of interest mainly for Orb.live to enable streamlined authentication with the NetBox Cloud platform.
