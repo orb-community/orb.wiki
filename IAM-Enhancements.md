@@ -4,12 +4,11 @@ This product note aims to capture and describe various desired enhancements to O
 
 # Table of contents
 
-1. [Support for Multiple Users in one Orb Account](#users)
-2. [User Permission Roles](#rbac)
+1. [Support for Multiple Users](#users)
+2. [User Permissions](#rbac)
 3. [API Credentials](#api)
 
-# Support for Multiple Users in one Orb Account
-<a name="users">
+# Support for Multiple Users<a name="users">
 
 ## User Story
 
@@ -27,7 +26,7 @@ _so that_ my staff can collaborate effectively and so that I can comply with my 
     3. by allowing the creation of additional user logins within an Orb user account
 4. The _preferred_ approach is to elevate the current Orb account to essentially become a tenant, where multiple users can be defined. This is a common and intuitive model and avoids the potential entanglements of users having access to multiple other user components.
 
-# User Permission Roles<a name="rbac">
+# User Permissions<a name="rbac">
 
 ## User Story
 
