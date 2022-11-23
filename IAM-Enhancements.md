@@ -1,4 +1,4 @@
-_Last update November 23, 2022 by rboucher@ns1.com_
+_Last updated November 23, 2022 by rboucher@ns1.com_
 
 This product note aims to capture and describe various desired enhancements to Orb's Identity and Access Management (IAM) features.
 
@@ -56,5 +56,6 @@ _so that_ I can provide only as much access as necessary to automations and be a
 ## Discussion
 
 1. This already exists today in the form of `PERMANENT_TOKEN`s, though with limited management capabilities:
-    1. API credentials should be revocable
-    2. API credentials should have associated permissions
+    1. API credentials should be a unique identity, distinct for the Orb account user
+    2. API credentials should be revocable
+    3. API credentials should have associated permissions
