@@ -38,3 +38,17 @@ _so that_ I can provide only as much access as necessary to each user (principle
 3. A more extensive implementation could provide roles based on Orb component types and REST API verbs:
     1. agents, agent groups, policies, datasets and sinks (users?)
     2. GET, POST, PUT, DELETE
+
+## API Credentials
+
+### User Story
+
+_As_ a user building API automations, 
+_I want_ to be able to use (and manage) credentials when using the Orb API that are distinct from my login credentials, 
+_so that_ I can provide only as much access as necessary to automations and be able to identify who (or what) made any changes.
+
+### Discussion
+
+1. This already exists today in the form of `PERMANENT_TOKEN`s, though with limited management capabilities:
+    1. API credentials should be revocable
+    2. API credentials should have associated permissions
