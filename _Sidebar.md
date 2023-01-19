@@ -32,7 +32,3 @@
 * [DNSv2](https://github.com/ns1labs/orb/wiki/DNS-v2)
 * [IAM Enhancements](https://github.com/ns1labs/orb/wiki/IAM-Enhancements)
 * [Supporting Flow Technologies](https://github.com/ns1labs/orb/wiki/Network-Traffic-Observability-using-Flow)
-
-## Tests
-
-* [Test Scenarios](https://github.com/ns1labs/orb/blob/develop/python-test/docs/index.md)
